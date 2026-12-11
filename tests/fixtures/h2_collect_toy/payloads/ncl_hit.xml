@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>1</numberOfRecords>
+  <records>
+    <record>
+      <recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>00000nam a2200000 i 4500</leader>
+          <controlfield tag="001">9900000000000001</controlfield>
+          <datafield tag="100" ind1="1" ind2=" ">
+            <subfield code="a">張|測試,</subfield>
+          </datafield>
+          <datafield tag="245" ind1="1" ind2="0">
+            <subfield code="a">測試論文丁之研究 /</subfield>
+            <subfield code="c">張測試[撰]</subfield>
+          </datafield>
+          <datafield tag="264" ind1=" " ind2="1">
+            <subfield code="c">民100[2011]</subfield>
+          </datafield>
+          <datafield tag="502" ind1=" " ind2=" ">
+            <subfield code="a">碩士論文--國立清華大學資訊工程學系</subfield>
+          </datafield>
+        </record>
+      </recordData>
+    </record>
+  </records>
+</searchRetrieveResponse>

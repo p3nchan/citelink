@@ -1,0 +1,67 @@
+{
+  "L1": {
+    "channels.nbinet": "not_configured",
+    "channels.ndltd": "hit",
+    "elements.author.status": "supported",
+    "elements.title.records.0.record_id": "ndltd:9000000101",
+    "elements.title.status": "supported",
+    "elements.venue.status": "supported",
+    "elements.year.status": "supported",
+    "full_tuple.record_ids": ["ndltd:9000000101"],
+    "full_tuple.status": "witness"
+  },
+  "L2": {
+    "elements.author.records.0.record_id": "ndltd:9000000104",
+    "elements.author.status": "supported",
+    "elements.title.records.0.record_id": "ndltd:9000000109",
+    "elements.title.status": "supported",
+    "elements.year.status": "supported",
+    "full_tuple.status": "no_witness"
+  },
+  "L3": {
+    "elements.author.status": "supported",
+    "elements.title.status": "unattested",
+    "full_tuple.status": "no_witness"
+  },
+  "L4": {
+    "elements.title.records.0.record_id": "ndltd:9000000104",
+    "elements.title.status": "supported",
+    "full_tuple.record_ids": ["ndltd:9000000104"],
+    "full_tuple.status": "witness"
+  },
+  "L5": {
+    "channels.doiorg": "hit",
+    "channels.openalex": "hit",
+    "elements.author.status": "supported",
+    "elements.doi.records.0.record_id": "doiorg:10.9999/synthetic.paper003",
+    "elements.doi.status": "supported",
+    "elements.title.status": "supported",
+    "full_tuple.doi_title_conflict": false,
+    "full_tuple.status": "witness"
+  },
+  "L6": {
+    "elements.doi.status": "supported",
+    "elements.title.status": "supported",
+    "full_tuple.doi_title_conflict": true,
+    "full_tuple.status": "no_witness"
+  },
+  "L7": {
+    "channels.periopath": "not_configured",
+    "full_tuple.status": "incomplete"
+  },
+  "L8": {
+    "channels.ndltd": "not_configured",
+    "elements.author.status": "channel_error",
+    "elements.title.status": "channel_error",
+    "elements.venue.status": "channel_error",
+    "elements.year.status": "channel_error",
+    "full_tuple.status": "incomplete"
+  },
+  "L9": {
+    "channels.pool": "hit",
+    "elements.author.records.0.record_id": "ndltd:9000000104",
+    "elements.title.records.0.record_id": "ndltd:9000000109",
+    "full_tuple.status": "no_witness",
+    "pool_size": 2
+  }
+}

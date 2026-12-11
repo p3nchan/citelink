@@ -1,0 +1,32 @@
+{
+  "error": null,
+  "http_status": 200,
+  "meta": {},
+  "op": "by_doi",
+  "query": {
+    "doi": "10.9999/synthetic.paper002"
+  },
+  "records": [
+    {
+      "authors": [
+        "Alex Example"
+      ],
+      "doi": "10.9999/synthetic.paper002",
+      "metadata_available": true,
+      "raw": {},
+      "record_id": "openalex:W9000000115",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 269",
+      "type": "article",
+      "url": null,
+      "venue": "Imaginary Paperbridge Example Journal",
+      "year": 2006
+    }
+  ],
+  "retry_after_s": null,
+  "source": "openalex",
+  "status": "hit",
+  "body": null,
+  "headers": {},
+  "fetched_at": "2026-01-01T00:00:00Z"
+}

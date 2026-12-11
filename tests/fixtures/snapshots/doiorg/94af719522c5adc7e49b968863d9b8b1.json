@@ -1,0 +1,33 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {},
+  "op": "resolve",
+  "query": {
+    "doi": "10.9998/imaginary.paper-bridge(gamma)"
+  },
+  "records": [
+    {
+      "authors": [
+        "王安和",
+        "王松林"
+      ],
+      "doi": "10.9998/imaginary.paper-bridge(gamma)",
+      "metadata_available": true,
+      "raw": {},
+      "record_id": "doiorg:10.9998/imaginary.paper-bridge(gamma)",
+      "source": "doiorg",
+      "title": "合成紙船觀測案例106研究",
+      "type": "article-journal",
+      "url": null,
+      "venue": "虛構紙橋示例學刊",
+      "year": 2012
+    }
+  ],
+  "retry_after_s": null,
+  "source": "doiorg",
+  "status": "hit"
+}

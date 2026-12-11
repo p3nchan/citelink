@@ -1,0 +1,21 @@
+{
+  "http_status": 200,
+  "records": [
+    {
+      "authors": [
+        "吳測甲"
+      ],
+      "doi": null,
+      "metadata_available": true,
+      "raw": {},
+      "record_id": "ncl:990000000000000001",
+      "source": "ncl",
+      "title": "玩具題名戊之探討",
+      "type": "thesis",
+      "url": null,
+      "venue": "國立清華大學資訊工程學系",
+      "year": 2005
+    }
+  ],
+  "status": "hit"
+}

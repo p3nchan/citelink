@@ -1,0 +1,33 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {},
+  "op": "by_doi",
+  "query": {
+    "doi": "10.9999/synthetic.paper003"
+  },
+  "records": [
+    {
+      "authors": [
+        "Jane Doe",
+        "John Roe"
+      ],
+      "doi": "10.9999/synthetic.paper003",
+      "metadata_available": true,
+      "raw": {},
+      "record_id": "openalex:W9000000122",
+      "source": "openalex",
+      "title": "Synthetic Paper on Imaginary Archive Gardens",
+      "type": "article",
+      "url": null,
+      "venue": "SYNTHETIC EXAMPLE JOURNAL",
+      "year": 2013
+    }
+  ],
+  "retry_after_s": null,
+  "source": "openalex",
+  "status": "hit"
+}

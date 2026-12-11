@@ -1,0 +1,23 @@
+{
+  "DOI": "10.1234/toy.2015.001",
+  "type": "article-journal",
+  "title": "An invented toy title for testing",
+  "author": [
+    {
+      "family": "Doe",
+      "given": "J."
+    },
+    {
+      "family": "Roe",
+      "given": "R."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2015
+      ]
+    ]
+  },
+  "container-title": "Journal of Toy Studies"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "citelink.splits/1",
+  "seed": 7,
+  "dev": [],
+  "cal": [
+    {
+      "doc_id": "c01",
+      "citations": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "doc_id": "c02",
+      "citations": [
+        1,
+        2
+      ]
+    }
+  ],
+  "test": [
+    {
+      "doc_id": "t01",
+      "idx": 2
+    },
+    {
+      "doc_id": "t02",
+      "idx": 1
+    },
+    {
+      "doc_id": "t03",
+      "idx": 1
+    }
+  ]
+}

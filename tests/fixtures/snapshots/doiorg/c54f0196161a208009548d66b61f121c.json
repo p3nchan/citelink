@@ -1,0 +1,18 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {
+    "ra": "Airiti"
+  },
+  "op": "ra",
+  "query": {
+    "prefix": "10.9996"
+  },
+  "records": [],
+  "retry_after_s": null,
+  "source": "doiorg",
+  "status": "hit"
+}

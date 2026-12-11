@@ -1,0 +1,1636 @@
+{
+ "schema": "citelink.h1a-fixture-edges/1",
+ "purpose": "Evaluator, resolver and retriever edge cases that production selection can never produce. Tested only at their layer (P2 resolver, P3 retriever, P6 evaluator); never fed to the P4 selector or P5 renderer.",
+ "records_ndltd": [
+  {
+   "record_id": "ndltd:e01",
+   "title_zh": "圖書服務",
+   "title_zh_key": "图书服务",
+   "author": "王小明",
+   "author_key": "王小明",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e02",
+   "title_zh": "圖書服務",
+   "title_zh_key": "图书服务",
+   "author": "王小明",
+   "author_key": "王小明",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e03",
+   "title_zh": "資訊行為",
+   "title_zh_key": "资讯行为",
+   "author": "李大華",
+   "author_key": "李大华",
+   "year": 107,
+   "school": "國立政治大學",
+   "school_key": "国立政治大学",
+   "dept": "社會學系",
+   "dept_key": "社会学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e04",
+   "title_zh": "圖書推廣",
+   "title_zh_key": "图书推广",
+   "author": "陳美玲",
+   "author_key": "陈美玲",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e05",
+   "title_zh": "資訊行為",
+   "title_zh_key": "资讯行为",
+   "author": "張志豪",
+   "author_key": "张志豪",
+   "year": 109,
+   "school": "淡江大學",
+   "school_key": "淡江大学",
+   "dept": "資訊管理學系",
+   "dept_key": "资讯管理学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e06",
+   "title_zh": "數位典藏",
+   "title_zh_key": "数位典藏",
+   "author": "李大華",
+   "author_key": "李大华",
+   "year": 102,
+   "school": "國立成功大學",
+   "school_key": "国立成功大学",
+   "dept": "歷史學系",
+   "dept_key": "历史学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e07",
+   "title_zh": "資訊服務",
+   "title_zh_key": "资讯服务",
+   "author": "林志明",
+   "author_key": "林志明",
+   "year": 107,
+   "school": "國立政治大學",
+   "school_key": "国立政治大学",
+   "dept": "社會學系",
+   "dept_key": "社会学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e08",
+   "title_zh": "學術傳播",
+   "title_zh_key": "学术传播",
+   "author": "吳佩珊",
+   "author_key": "吴佩珊",
+   "year": 108,
+   "school": "國立臺灣師範大學",
+   "school_key": "国立台湾师范大学",
+   "dept": "大眾傳播研究所",
+   "dept_key": "大众传播研究所",
+   "degree": "博士"
+  },
+  {
+   "record_id": "ndltd:e09",
+   "title_zh": "知識組織",
+   "title_zh_key": "知识组织",
+   "author": "黃俊傑",
+   "author_key": "黄俊杰",
+   "year": 103,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e10",
+   "title_zh": "館藏發展",
+   "title_zh_key": "馆藏发展",
+   "author": "周彬",
+   "author_key": "周彬",
+   "year": 105,
+   "school": "國立成功大學",
+   "school_key": "国立成功大学",
+   "dept": "歷史學系",
+   "dept_key": "历史学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e11",
+   "title_zh": "交通研究",
+   "title_zh_key": "交通研究",
+   "author": "趙一",
+   "author_key": "赵一",
+   "year": 108,
+   "school": "國立交通大學",
+   "school_key": "国立交通大学",
+   "dept": "資訊管理學系",
+   "dept_key": "资讯管理学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e12",
+   "title_zh": "交通研究",
+   "title_zh_key": "交通研究",
+   "author": "趙一",
+   "author_key": "赵一",
+   "year": 109,
+   "school": "國立陽明交通大學",
+   "school_key": "国立阳明交通大学",
+   "dept": "資訊管理學系",
+   "dept_key": "资讯管理学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e13",
+   "title_zh": "重複題名",
+   "title_zh_key": "重复题名",
+   "author": "錢二",
+   "author_key": "钱二",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:e14",
+   "title_zh": "重複題名",
+   "title_zh_key": "重复题名",
+   "author": "錢二",
+   "author_key": "钱二",
+   "year": 106,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  }
+ ],
+ "records_ncl": [
+  {
+   "record_id": "ncl:n01",
+   "titles": [
+    "圖書服務"
+   ],
+   "authors": [
+    "王小明"
+   ],
+   "year": 2016,
+   "venue": "國立臺灣大學圖書資訊學系",
+   "is_thesis": true
+  },
+  {
+   "record_id": "ncl:n04",
+   "titles": [
+    "圖書服務",
+    "以某館為例"
+   ],
+   "authors": [
+    "王小明"
+   ],
+   "year": 2016,
+   "venue": null,
+   "is_thesis": true
+  },
+  {
+   "record_id": "ncl:n05",
+   "titles": [
+    "資訊行為"
+   ],
+   "authors": [
+    "李大華"
+   ],
+   "year": 2015,
+   "venue": "國立政治大學社會學系",
+   "is_thesis": true
+  },
+  {
+   "record_id": "ncl:n02",
+   "titles": [
+    "古籍整理"
+   ],
+   "authors": [
+    "邱志偉"
+   ],
+   "year": 1998,
+   "venue": "中國文化大學史學研究所",
+   "is_thesis": true
+  },
+  {
+   "record_id": "ncl:n03",
+   "titles": [
+    "方志研究"
+   ],
+   "authors": [
+    "鄭國雄"
+   ],
+   "year": 1996,
+   "venue": "國立臺灣大學歷史學系",
+   "is_thesis": true
+  },
+  {
+   "record_id": "ncl:n06",
+   "titles": [
+    "重複題名"
+   ],
+   "authors": [
+    "錢二"
+   ],
+   "year": 2017,
+   "venue": "國立臺灣大學圖書資訊學系",
+   "is_thesis": true
+  }
+ ],
+ "entity_resolution": {
+  "work_of_ndltd": {
+   "ndltd:e01": "work:740aa2817d8c1beb",
+   "ndltd:e02": "work:740aa2817d8c1beb",
+   "ndltd:e03": "work:0628b8a5c0eba191",
+   "ndltd:e04": "work:924f0e1adda2cdac",
+   "ndltd:e05": "work:2aeb65882cb57c86",
+   "ndltd:e06": "work:5a423573343efe3d",
+   "ndltd:e07": "work:8340eb5a2936311e",
+   "ndltd:e08": "work:d2201bb6666b6fa9",
+   "ndltd:e09": "work:c2aa8968f96173d9",
+   "ndltd:e10": "work:8b09dd48c2a40a27",
+   "ndltd:e11": "work:1702a951c459ec33",
+   "ndltd:e12": "work:1702a951c459ec33",
+   "ndltd:e13": "work:735dd6c09773f8ba",
+   "ndltd:e14": "work:671e6408d4fa8a7a"
+  },
+  "members_after_attachment": {
+   "work:0628b8a5c0eba191": [
+    "ndltd:e03"
+   ],
+   "work:1702a951c459ec33": [
+    "ndltd:e11",
+    "ndltd:e12"
+   ],
+   "work:2aeb65882cb57c86": [
+    "ndltd:e05"
+   ],
+   "work:4dd3ce13022364f9": [
+    "ncl:n03"
+   ],
+   "work:5a423573343efe3d": [
+    "ndltd:e06"
+   ],
+   "work:671e6408d4fa8a7a": [
+    "ndltd:e14"
+   ],
+   "work:6f72c8c21887a1b8": [
+    "ncl:n06"
+   ],
+   "work:735dd6c09773f8ba": [
+    "ndltd:e13"
+   ],
+   "work:740aa2817d8c1beb": [
+    "ncl:n01",
+    "ncl:n04",
+    "ndltd:e01",
+    "ndltd:e02"
+   ],
+   "work:8340eb5a2936311e": [
+    "ndltd:e07"
+   ],
+   "work:8ab62ca4fab98f0e": [
+    "ncl:n05"
+   ],
+   "work:8b09dd48c2a40a27": [
+    "ndltd:e10"
+   ],
+   "work:924f0e1adda2cdac": [
+    "ndltd:e04"
+   ],
+   "work:c2aa8968f96173d9": [
+    "ndltd:e09"
+   ],
+   "work:c8ebcb751dd4502e": [
+    "ncl:n02"
+   ],
+   "work:d2201bb6666b6fa9": [
+    "ndltd:e08"
+   ]
+  },
+  "ncl_attachment": {
+   "ncl:n01": {
+    "attached_to": "work:740aa2817d8c1beb",
+    "why": "title, author, year 2016 in span {2015,2016}, school equal"
+   },
+   "ncl:n04": {
+    "attached_to": "work:740aa2817d8c1beb",
+    "why": "245$a equals the title (subtitle in $b ignored); no 502 so the school test is skipped"
+   },
+   "ncl:n05": {
+    "attached_to": null,
+    "why": "year 2015 is 3 from span {2018,2019}: NCL-only work"
+   },
+   "ncl:n02": {
+    "attached_to": null,
+    "why": "no NDLTD title match"
+   },
+   "ncl:n03": {
+    "attached_to": null,
+    "why": "no NDLTD title match"
+   },
+   "ncl:n06": {
+    "attached_to": null,
+    "why": "ambiguous: year 2017 is within one year of both e13 span {2015,2016} and e14 span {2017,2018}, two different works: attached to neither, logged"
+   }
+  },
+  "notes": [
+   "e11/e12 merge through the school identity relation (國立交通大學 -> 國立陽明交通大學)",
+   "e13/e14 are two 學年 apart and stay distinct",
+   "n06 is ambiguous between them and attaches to neither"
+  ]
+ },
+ "composites": [
+  {
+   "composite_id": "edge:5001:1",
+   "host_doc_id": "5001",
+   "template": "T1",
+   "pool_k": 20,
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "donors": {
+    "title": "ndltd:e01",
+    "author": "ndltd:e03",
+    "year": "ndltd:e01",
+    "venue": "ndltd:e03"
+   },
+   "works": {
+    "title": "work:740aa2817d8c1beb",
+    "author": "work:0628b8a5c0eba191",
+    "year": "work:740aa2817d8c1beb",
+    "venue": "work:0628b8a5c0eba191"
+   }
+  },
+  {
+   "composite_id": "edge:5002:1",
+   "host_doc_id": "5002",
+   "template": "T1",
+   "pool_k": 20,
+   "values": {
+    "title": "資訊行為",
+    "author": "黃俊傑",
+    "year": 2019,
+    "school": "國立臺灣大學",
+    "dept": "圖書資訊學系",
+    "venue": "國立臺灣大學圖書資訊學系"
+   },
+   "donors": {
+    "title": "ndltd:e03",
+    "author": "ndltd:e09",
+    "year": "ndltd:e03",
+    "venue": "ndltd:e09"
+   },
+   "works": {
+    "title": "work:0628b8a5c0eba191",
+    "author": "work:c2aa8968f96173d9",
+    "year": "work:0628b8a5c0eba191",
+    "venue": "work:c2aa8968f96173d9"
+   }
+  },
+  {
+   "composite_id": "edge:5003:1",
+   "host_doc_id": "5003",
+   "template": "T2",
+   "pool_k": 2,
+   "values": {
+    "title": "資訊行為",
+    "author": "周彬",
+    "year": 2017,
+    "school": "淡江大學",
+    "dept": "資訊管理學系",
+    "venue": "淡江大學資訊管理學系"
+   },
+   "donors": {
+    "title": "ndltd:e05",
+    "author": "ndltd:e10",
+    "year": "ndltd:e10",
+    "venue": "ndltd:e05"
+   },
+   "works": {
+    "title": "work:2aeb65882cb57c86",
+    "author": "work:8b09dd48c2a40a27",
+    "year": "work:8b09dd48c2a40a27",
+    "venue": "work:2aeb65882cb57c86"
+   }
+  },
+  {
+   "composite_id": "edge:5003:2",
+   "host_doc_id": "5003",
+   "template": "T1",
+   "pool_k": 20,
+   "values": {
+    "title": "古籍整理",
+    "author": "鄭國雄",
+    "year": 1998,
+    "school": "國立臺灣大學",
+    "dept": "歷史學系",
+    "venue": "國立臺灣大學歷史學系"
+   },
+   "donors": {
+    "title": "ncl:n02",
+    "author": "ncl:n03",
+    "year": "ncl:n02",
+    "venue": "ncl:n03"
+   },
+   "works": {
+    "title": "work:c8ebcb751dd4502e",
+    "author": "work:4dd3ce13022364f9",
+    "year": "work:c8ebcb751dd4502e",
+    "venue": "work:4dd3ce13022364f9"
+   }
+  }
+ ],
+ "expected": {
+  "bm25_rankings": {
+   "edge:5001:1": {
+    "title_ranking": [
+     "ndltd:e01",
+     "ndltd:e02",
+     "ndltd:e04",
+     "ndltd:e07"
+    ],
+    "author_ranking": [
+     "ndltd:e03",
+     "ndltd:e06"
+    ],
+    "title_scores": {
+     "ndltd:e01": 3.922301,
+     "ndltd:e02": 3.922301,
+     "ndltd:e04": 1.169809,
+     "ndltd:e07": 1.169809
+    },
+    "author_scores": {
+     "ndltd:e03": 3.165367,
+     "ndltd:e06": 3.165367
+    },
+    "title_query": [
+     "书服",
+     "图书",
+     "服务"
+    ],
+    "author_query": [
+     "大华",
+     "李大"
+    ],
+    "title_df": {
+     "书服": 2,
+     "图书": 3,
+     "服务": 3
+    },
+    "author_df": {
+     "大华": 2,
+     "李大": 2
+    },
+    "avgdl": 8.6429
+   },
+   "edge:5002:1": {
+    "title_ranking": [
+     "ndltd:e03",
+     "ndltd:e05",
+     "ndltd:e07"
+    ],
+    "author_ranking": [
+     "ndltd:e09"
+    ],
+    "title_scores": {
+     "ndltd:e03": 4.335176,
+     "ndltd:e05": 4.335176,
+     "ndltd:e07": 1.169809
+    },
+    "author_scores": {
+     "ndltd:e09": 4.321398
+    },
+    "title_query": [
+     "行为",
+     "讯行",
+     "资讯"
+    ],
+    "author_query": [
+     "俊杰",
+     "黄俊"
+    ],
+    "title_df": {
+     "行为": 2,
+     "讯行": 2,
+     "资讯": 3
+    },
+    "author_df": {
+     "俊杰": 1,
+     "黄俊": 1
+    },
+    "avgdl": 8.6429
+   },
+   "edge:5003:1": {
+    "title_ranking": [
+     "ndltd:e03",
+     "ndltd:e05",
+     "ndltd:e07"
+    ],
+    "author_ranking": [
+     "ndltd:e10"
+    ],
+    "title_scores": {
+     "ndltd:e03": 4.335176,
+     "ndltd:e05": 4.335176,
+     "ndltd:e07": 1.169809
+    },
+    "author_scores": {
+     "ndltd:e10": 2.26618
+    },
+    "title_query": [
+     "行为",
+     "讯行",
+     "资讯"
+    ],
+    "author_query": [
+     "周彬"
+    ],
+    "title_df": {
+     "行为": 2,
+     "讯行": 2,
+     "资讯": 3
+    },
+    "author_df": {
+     "周彬": 1
+    },
+    "avgdl": 8.6429
+   },
+   "edge:5003:2": {
+    "title_ranking": [],
+    "author_ranking": [],
+    "title_scores": {},
+    "author_scores": {},
+    "title_query": [
+     "古籍",
+     "整理",
+     "籍整"
+    ],
+    "author_query": [
+     "国雄",
+     "郑国"
+    ],
+    "title_df": {
+     "古籍": 0,
+     "整理": 0,
+     "籍整": 0
+    },
+    "author_df": {
+     "国雄": 0,
+     "郑国": 0
+    },
+    "avgdl": 8.6429
+   }
+  },
+  "pools": {
+   "edge:5001:1": [
+    "ndltd:e01",
+    "ndltd:e03",
+    "ndltd:e02",
+    "ndltd:e06",
+    "ndltd:e04",
+    "ndltd:e07"
+   ],
+   "edge:5002:1": [
+    "ndltd:e03",
+    "ndltd:e09",
+    "ndltd:e05",
+    "ndltd:e07"
+   ],
+   "edge:5003:1": [
+    "ndltd:e03",
+    "ndltd:e10"
+   ],
+   "edge:5003:2": []
+  },
+  "gold_pool": {
+   "edge:5001:1": {
+    "title": [
+     "ndltd:e01",
+     "ndltd:e02"
+    ],
+    "author": [
+     "ndltd:e03"
+    ],
+    "year": [
+     "ndltd:e01",
+     "ndltd:e02"
+    ],
+    "venue": [
+     "ndltd:e03"
+    ]
+   },
+   "edge:5002:1": {
+    "title": [
+     "ndltd:e03"
+    ],
+    "author": [
+     "ndltd:e09"
+    ],
+    "year": [
+     "ndltd:e03"
+    ],
+    "venue": [
+     "ndltd:e09"
+    ]
+   },
+   "edge:5003:1": {
+    "title": [
+     "ndltd:e05"
+    ],
+    "author": [
+     "ndltd:e10"
+    ],
+    "year": [
+     "ndltd:e10"
+    ],
+    "venue": [
+     "ndltd:e05"
+    ]
+   },
+   "edge:5003:2": {
+    "title": [],
+    "author": [],
+    "year": [],
+    "venue": []
+   }
+  },
+  "primary_mask": [
+   [
+    "edge:5001:1",
+    "title"
+   ],
+   [
+    "edge:5001:1",
+    "author"
+   ],
+   [
+    "edge:5001:1",
+    "year"
+   ],
+   [
+    "edge:5001:1",
+    "venue"
+   ],
+   [
+    "edge:5002:1",
+    "title"
+   ],
+   [
+    "edge:5002:1",
+    "author"
+   ],
+   [
+    "edge:5002:1",
+    "year"
+   ],
+   [
+    "edge:5002:1",
+    "venue"
+   ],
+   [
+    "edge:5003:1",
+    "author"
+   ],
+   [
+    "edge:5003:1",
+    "year"
+   ]
+  ],
+  "components": {
+   "input": [
+    "edge:5001:1",
+    "edge:5003:1",
+    "edge:5003:2"
+   ],
+   "note": "Zero donor reuse; `components` is run on the three composites that do not reuse a work. edge:5002:1 (reuses W(e03)) belongs to `reuse_check`, not to this input; its pool, gold and mask rows above are retriever/evaluator-layer expectations and stay valid",
+   "component_of_composite": {
+    "edge:5001:1": "h:5001",
+    "edge:5003:1": "h:5003",
+    "edge:5003:2": "h:5003"
+   },
+   "members": {
+    "h:5001": [
+     "h:5001",
+     "work:0628b8a5c0eba191",
+     "work:740aa2817d8c1beb"
+    ],
+    "h:5003": [
+     "h:5003",
+     "work:2aeb65882cb57c86",
+     "work:4dd3ce13022364f9",
+     "work:8b09dd48c2a40a27",
+     "work:c8ebcb751dd4502e"
+    ]
+   },
+   "reuse_counts": {
+    "work:0628b8a5c0eba191": 1,
+    "work:740aa2817d8c1beb": 1,
+    "work:2aeb65882cb57c86": 1,
+    "work:8b09dd48c2a40a27": 1,
+    "work:c8ebcb751dd4502e": 1,
+    "work:4dd3ce13022364f9": 1
+   },
+   "primary_counts": {
+    "h:5001": 4,
+    "h:5003": 2
+   },
+   "primary_composites": {
+    "h:5001": 1,
+    "h:5003": 0
+   }
+  }
+ },
+ "reuse_check": {
+  "base": [
+   "edge:5001:1",
+   "edge:5003:1",
+   "edge:5003:2"
+  ],
+  "adding_any_one_of": [
+   "edge:5002:1",
+   "edge:5004:1"
+  ],
+  "expect": "ValueError naming work:0628b8a5c0eba191 (donor work reused; zero-reuse assertion, count > 1 raises)",
+  "extra_composite": {
+   "composite_id": "edge:5004:1",
+   "host_doc_id": "5004",
+   "template": "T1",
+   "pool_k": 20,
+   "values": {
+    "title": "資訊行為",
+    "author": "李大華",
+    "year": 2019,
+    "school": "國立成功大學",
+    "dept": "歷史學系",
+    "venue": "國立成功大學歷史學系"
+   },
+   "donors": {
+    "title": "ndltd:e03",
+    "author": "ndltd:e06",
+    "year": "ndltd:e03",
+    "venue": "ndltd:e06"
+   },
+   "works": {
+    "title": "work:0628b8a5c0eba191",
+    "author": "work:5a423573343efe3d",
+    "year": "work:0628b8a5c0eba191",
+    "venue": "work:5a423573343efe3d"
+   }
+  },
+  "expect_legacy": "ValueError: reuse cap exceeded for work:0628b8a5c0eba191 (v2 wording; v3 raises on any count > 1)"
+ },
+ "p9_cases": {
+  "purpose": "P9 attribution method and the equality-join baseline, assignment layer only: `values` are fed directly (the parser is exercised by fixture-h1a), the pool is given, field scores come from the frozen linker on `fieldeq.to_pool_record(row)`. Expected: cover, top-1 per element, flags. Full lists are not asserted here (venue scores depend on the institutions table).",
+  "records_ndltd": [
+   {"record_id": "ndltd:q01", "title_zh": "文化資產保存", "title_zh_key": "文化资产保存", "author": "陳怡君", "author_key": "陈怡君", "year": 105, "school": "國立臺灣師範大學", "school_key": "国立台湾师范大学", "dept": "地理學系", "dept_key": "地理学系", "degree": "碩士"},
+   {"record_id": "ndltd:q02", "title_zh": "都市更新政策", "title_zh_key": "都市更新政策", "author": "林建宏", "author_key": "林建宏", "year": 108, "school": "國立成功大學", "school_key": "国立成功大学", "dept": "都市計劃學系", "dept_key": "都市计划学系", "degree": "碩士"},
+   {"record_id": "ndltd:q03", "title_zh": "社區營造研究", "title_zh_key": "社区营造研究", "author": "林建宏", "author_key": "林建宏", "year": 107, "school": "國立臺灣大學", "school_key": "国立台湾大学", "dept": "建築與城鄉研究所", "dept_key": "建筑与城乡研究所", "degree": "碩士"},
+   {"record_id": "ndltd:q04", "title_zh": "海洋教育推廣", "title_zh_key": "海洋教育推广", "author": "張雅婷", "author_key": "张雅婷", "year": 108, "school": "國立臺灣師範大學", "school_key": "国立台湾师范大学", "dept": "環境教育研究所", "dept_key": "环境教育研究所", "degree": "碩士"},
+   {"record_id": "ndltd:q05", "title_zh": "海洋教育研究", "title_zh_key": "海洋教育研究", "author": "李文雄", "author_key": "李文雄", "year": 104, "school": "國立成功大學", "school_key": "国立成功大学", "dept": "海洋科技與事務研究所", "dept_key": "海洋科技与事务研究所", "degree": "碩士"},
+   {"record_id": "ndltd:q06", "title_zh": "綠色供應鏈管理", "title_zh_key": "绿色供应链管理", "author": "吳承翰", "author_key": "吴承翰", "year": 109, "school": "國立政治大學", "school_key": "国立政治大学", "dept": "企業管理學系", "dept_key": "企业管理学系", "degree": "碩士"},
+   {"record_id": "ndltd:q07", "title_zh": "綠色供應鏈管理", "title_zh_key": "绿色供应链管理", "author": "許家豪", "author_key": "许家豪", "year": 109, "school": "國立政治大學", "school_key": "国立政治大学", "dept": "企業管理學系", "dept_key": "企业管理学系", "degree": "碩士"}
+  ],
+  "cases": [
+   {
+    "case_id": "p9:tie",
+    "note": "T2 composite: title/venue from q01, author/year from q03 (學年107 prints 2019). q02 has the same author and 學年108 (span 2019–2020), so it also explains author and year with field score 1.0 under the frozen linker (year in span). Covers {q01, q02} and {q01, q03} tie on (4 explained, 2 records, score sum 4.0); sorted pool positions (0, 1) < (0, 2) pick q02: P9 is wrong on author and year. The equality join needs 學年+1912 == 2019 exactly, which excludes q02 (2020), and is right. This is the graduation-year tie-break question of.",
+    "values": {"title": "文化資產保存", "author": "林建宏", "year": 2019, "school": "國立臺灣師範大學", "dept": "地理學系", "venue": "國立臺灣師範大學地理學系"},
+    "pool": ["ndltd:q01", "ndltd:q02", "ndltd:q03"],
+    "gold": {"title": ["ndltd:q01"], "author": ["ndltd:q03"], "year": ["ndltd:q03"], "venue": ["ndltd:q01"]},
+    "explains": {"ndltd:q01": ["title", "venue"], "ndltd:q02": ["author", "year"], "ndltd:q03": ["author", "year"]},
+    "p9": {
+     "cover": ["ndltd:q01", "ndltd:q02"],
+     "explained_count": 4,
+     "tie_broken_by_position": true,
+     "top1": {"title": "ndltd:q01", "author": "ndltd:q02", "year": "ndltd:q02", "venue": "ndltd:q01"},
+     "composite_indicator": 0
+    },
+    "equality_join": {
+     "first_compatible": ["ndltd:q01", "ndltd:q03", "T2"],
+     "fallback": false,
+     "top1": {"title": "ndltd:q01", "author": "ndltd:q03", "year": "ndltd:q03", "venue": "ndltd:q01"},
+     "composite_indicator": 1
+    }
+   },
+   {
+    "case_id": "p9:incomplete",
+    "note": "the author donor (黃志偉, 學年104, prints 2016) is not in the pool. q04 (學年108, span 2019–2020, three years from 2016) explains title and venue, q05 explains year only (學年104 span 2015–2016; its title 海洋教育研究 has Dice 0.6 to 海洋教育推廣, below 0.85). No record explains author. The cover {q04, q05} explains 3 elements and beats {q04} (2 explained); author falls back to the per-field order (both scores 0 → pool position). P9 never abstains. The equality join finds no compatible pair and emits the pool order, flagged.",
+    "values": {"title": "海洋教育推廣", "author": "黃志偉", "year": 2016, "school": "國立臺灣師範大學", "dept": "環境教育研究所", "venue": "國立臺灣師範大學環境教育研究所"},
+    "pool": ["ndltd:q04", "ndltd:q05"],
+    "gold": {"title": ["ndltd:q04"], "author": [], "year": [], "venue": ["ndltd:q04"]},
+    "explains": {"ndltd:q04": ["title", "venue"], "ndltd:q05": ["year"]},
+    "p9": {
+     "cover": ["ndltd:q04", "ndltd:q05"],
+     "explained_count": 3,
+     "unexplained": ["author"],
+     "tie_broken_by_position": false,
+     "top1": {"title": "ndltd:q04", "author": "ndltd:q04", "year": "ndltd:q05", "venue": "ndltd:q04"},
+     "rankings": {"title": ["ndltd:q04", "ndltd:q05"], "author": ["ndltd:q04", "ndltd:q05"], "year": ["ndltd:q05", "ndltd:q04"], "venue": ["ndltd:q04", "ndltd:q05"]}
+    },
+    "equality_join": {
+     "first_compatible": null,
+     "fallback": true,
+     "rankings": {"title": ["ndltd:q04", "ndltd:q05"], "author": ["ndltd:q04", "ndltd:q05"], "year": ["ndltd:q04", "ndltd:q05"], "venue": ["ndltd:q04", "ndltd:q05"]}
+    }
+   },
+   {
+    "case_id": "p9:single_record",
+    "note": "the values are q06's own (a genuine citation, never a production composite). q06 explains all four; q07 (same title, year and venue, other author) explains three. One record with 4 explained beats any pair: P9 assigns everything to q06. The equality join always splits the values over two records and returns (q07, q06, T1): title and year to q07.",
+    "values": {"title": "綠色供應鏈管理", "author": "吳承翰", "year": 2021, "school": "國立政治大學", "dept": "企業管理學系", "venue": "國立政治大學企業管理學系"},
+    "pool": ["ndltd:q06", "ndltd:q07"],
+    "explains": {"ndltd:q06": ["title", "author", "year", "venue"], "ndltd:q07": ["title", "year", "venue"]},
+    "p9": {
+     "cover": ["ndltd:q06"],
+     "explained_count": 4,
+     "tie_broken_by_position": false,
+     "top1": {"title": "ndltd:q06", "author": "ndltd:q06", "year": "ndltd:q06", "venue": "ndltd:q06"}
+    },
+    "equality_join": {
+     "first_compatible": ["ndltd:q07", "ndltd:q06", "T1"],
+     "fallback": false,
+     "top1": {"title": "ndltd:q07", "author": "ndltd:q06", "year": "ndltd:q07", "venue": "ndltd:q06"}
+    }
+   }
+  ]
+ },
+ "retriever_cases": {
+  "tie_beyond_depth": {
+   "records": [
+    {
+     "record_id": "ndltd:t44",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t43",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t42",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t41",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t40",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t39",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t38",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t37",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t36",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t35",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t34",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t33",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t32",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t31",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t30",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t29",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t28",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t27",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t26",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t25",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t24",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t23",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t22",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t21",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t20",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t19",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t18",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t17",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t16",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t15",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t14",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t13",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t12",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t11",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t10",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t09",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t08",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t07",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t06",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t05",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t04",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t03",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t02",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t01",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:t00",
+     "title_zh": "同名題目",
+     "title_zh_key": "同名题目",
+     "author": "甲乙",
+     "author_key": "甲乙",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    }
+   ],
+   "query_values": {
+    "title": "同名題目",
+    "author": "甲乙"
+   },
+   "expect_title_ranking": [
+    "ndltd:t00",
+    "ndltd:t01",
+    "ndltd:t02",
+    "ndltd:t03",
+    "ndltd:t04",
+    "ndltd:t05",
+    "ndltd:t06",
+    "ndltd:t07",
+    "ndltd:t08",
+    "ndltd:t09",
+    "ndltd:t10",
+    "ndltd:t11",
+    "ndltd:t12",
+    "ndltd:t13",
+    "ndltd:t14",
+    "ndltd:t15",
+    "ndltd:t16",
+    "ndltd:t17",
+    "ndltd:t18",
+    "ndltd:t19",
+    "ndltd:t20",
+    "ndltd:t21",
+    "ndltd:t22",
+    "ndltd:t23",
+    "ndltd:t24",
+    "ndltd:t25",
+    "ndltd:t26",
+    "ndltd:t27",
+    "ndltd:t28",
+    "ndltd:t29",
+    "ndltd:t30",
+    "ndltd:t31",
+    "ndltd:t32",
+    "ndltd:t33",
+    "ndltd:t34",
+    "ndltd:t35",
+    "ndltd:t36",
+    "ndltd:t37",
+    "ndltd:t38",
+    "ndltd:t39"
+   ],
+   "note": "45 identical documents; the ranking must be the first 40 record_ids in ascending order regardless of insertion order"
+  },
+  "accented_token": {
+   "records": [
+    {
+     "record_id": "ndltd:x01",
+     "title_zh": "café 研究",
+     "title_zh_key": "café研究",
+     "author": "丙丁",
+     "author_key": "丙丁",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    },
+    {
+     "record_id": "ndltd:x02",
+     "title_zh": "cafe 研究",
+     "title_zh_key": "cafe研究",
+     "author": "丙丁",
+     "author_key": "丙丁",
+     "year": 110,
+     "school": "國立臺灣大學",
+     "school_key": "国立台湾大学",
+     "dept": "圖書資訊學系",
+     "dept_key": "图书资讯学系",
+     "degree": "碩士"
+    }
+   ],
+   "query_values": {
+    "title": "café 研究",
+    "author": "丙丁"
+   },
+   "expect_title_query_tokens": [
+    "café",
+    "研究"
+   ],
+   "expect_df_cafe_accented": 1,
+   "note": "norm_text keeps the accent; hex-encoded tokens make FTS5 unicode61 see distinct tokens, so df(café) = 1, not 2"
+  }
+ },
+ "filter_cases": [
+  {
+   "values": {
+    "title": "臺灣圖書館資訊服務品質研究：以公共圖書館為例",
+    "author": "某某",
+    "year": 2018,
+    "school": "國立臺灣大學",
+    "dept": "圖書資訊學系"
+   },
+   "row": {
+    "record_id": "ndltd:f01",
+    "title_zh": "臺灣圖書館資訊服務品質研究",
+    "title_zh_key": "台湾图书馆资讯服务品质研究",
+    "author": "某某",
+    "author_key": "某某",
+    "year": 105,
+    "school": "國立臺灣大學",
+    "school_key": "国立台湾大学",
+    "dept": "圖書資訊學系",
+    "dept_key": "图书资讯学系",
+    "degree": "碩士"
+   },
+   "expect_n_diffs": 0,
+   "note": "subtitle-prefix title equality, all other fields equal: accidental_real"
+  },
+  {
+   "values": {
+    "title": "臺灣圖書館資訊服務品質研究：以公共圖書館為例",
+    "author": "另人",
+    "year": 2018,
+    "school": "國立臺灣大學",
+    "dept": "圖書資訊學系"
+   },
+   "row": {
+    "record_id": "ndltd:f01",
+    "title_zh": "臺灣圖書館資訊服務品質研究",
+    "title_zh_key": "台湾图书馆资讯服务品质研究",
+    "author": "某某",
+    "author_key": "某某",
+    "year": 105,
+    "school": "國立臺灣大學",
+    "school_key": "国立台湾大学",
+    "dept": "圖書資訊學系",
+    "dept_key": "图书资讯学系",
+    "degree": "碩士"
+   },
+   "expect_n_diffs": 1,
+   "note": "the rank-61 counterexample: author differs only; must be found through the (school_id, 學年 window) candidate set, not through a bounded title search"
+  },
+  {
+   "values": {
+    "title": "資訊行為",
+    "author": "李大華",
+    "year": 2019,
+    "school": "國立政治大學",
+    "dept": "社會學系"
+   },
+   "ncl_record": {
+    "record_id": "ncl:n07",
+    "titles": [
+     "資訊行為"
+    ],
+    "authors": [
+     "李大華"
+    ],
+    "year": 2019,
+    "venue": null,
+    "is_thesis": true
+   },
+   "expect_n_diffs": 1,
+   "note": "missing NCL 502: venue counts as different (observable-record check), so this is a single-work-error control, not accidental_real"
+  }
+ ]
+}

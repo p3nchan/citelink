@@ -1,0 +1,17 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {},
+  "op": "search",
+  "query": {
+    "per_page": 10,
+    "title": "合成紙船觀測案例023研究"
+  },
+  "records": [],
+  "retry_after_s": null,
+  "source": "openalex",
+  "status": "no_match"
+}

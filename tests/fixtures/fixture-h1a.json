@@ -1,0 +1,1918 @@
+{
+ "schema": "citelink.h1a-fixture-production/1",
+ "purpose": "Production-valid worked contract: every record passes donor eligibility with a recognized school, every composite follows the two templates with printed year = 學年 + 1912 and host-date feasibility, no donor work is reused, every rendered string passes the frozen parser and the preservation checks. The comparator ranking is the actual citelink.linker element-support order on the pool; the method ranking is stipulated. Expected values were computed by an independent reference implementation and hand-checked.",
+ "params": {
+  "k1": 1.2,
+  "b": 0.75,
+  "k": 20,
+  "depth": 40,
+  "idf": "ln((N - n + 0.5)/(n + 0.5)), values <= 0 replaced by 1e-6",
+  "score_rounding": 6,
+  "tie_break": "record_id ascending",
+  "record_text": "bigrams(title_zh) + bigrams(author) + [str(year+1911), str(year+1912)] + [norm_key(school), norm_key(dept)]; tokens hex-encoded identically in FTS5 and reference (t + utf8 hex)",
+  "pool_rule": "round-robin interleave of the title-value ranking and the author-value ranking (title first), each cut to depth after ordering, deduplicated, cut to k",
+  "N": 13,
+  "avgdl": 9.0
+ },
+ "hosts": {
+  "4001": {
+   "collection": "123456789/5",
+   "year": 2020
+  },
+  "4002": {
+   "collection": "123456789/5",
+   "year": 2022
+  },
+  "4003": {
+   "collection": "123456789/105",
+   "year": 2019
+  }
+ },
+ "records_ndltd": [
+  {
+   "record_id": "ndltd:p01",
+   "title_zh": "圖書服務",
+   "title_zh_key": "图书服务",
+   "author": "王小明",
+   "author_key": "王小明",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p02",
+   "title_zh": "圖書服務",
+   "title_zh_key": "图书服务",
+   "author": "王小明",
+   "author_key": "王小明",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p03",
+   "title_zh": "資訊行為",
+   "title_zh_key": "资讯行为",
+   "author": "李大華",
+   "author_key": "李大华",
+   "year": 107,
+   "school": "國立政治大學",
+   "school_key": "国立政治大学",
+   "dept": "社會學系",
+   "dept_key": "社会学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p04",
+   "title_zh": "圖書推廣",
+   "title_zh_key": "图书推广",
+   "author": "陳美玲",
+   "author_key": "陈美玲",
+   "year": 104,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p05",
+   "title_zh": "資訊行為",
+   "title_zh_key": "资讯行为",
+   "author": "張志豪",
+   "author_key": "张志豪",
+   "year": 109,
+   "school": "淡江大學",
+   "school_key": "淡江大学",
+   "dept": "資訊管理學系",
+   "dept_key": "资讯管理学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p06",
+   "title_zh": "數位典藏",
+   "title_zh_key": "数位典藏",
+   "author": "李大華",
+   "author_key": "李大华",
+   "year": 102,
+   "school": "國立成功大學",
+   "school_key": "国立成功大学",
+   "dept": "歷史學系",
+   "dept_key": "历史学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p07",
+   "title_zh": "資訊服務",
+   "title_zh_key": "资讯服务",
+   "author": "林志明",
+   "author_key": "林志明",
+   "year": 107,
+   "school": "國立政治大學",
+   "school_key": "国立政治大学",
+   "dept": "社會學系",
+   "dept_key": "社会学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p08",
+   "title_zh": "學術傳播",
+   "title_zh_key": "学术传播",
+   "author": "吳佩珊",
+   "author_key": "吴佩珊",
+   "year": 108,
+   "school": "國立臺灣師範大學",
+   "school_key": "国立台湾师范大学",
+   "dept": "大眾傳播研究所",
+   "dept_key": "大众传播研究所",
+   "degree": "博士"
+  },
+  {
+   "record_id": "ndltd:p09",
+   "title_zh": "知識組織",
+   "title_zh_key": "知识组织",
+   "author": "黃俊傑",
+   "author_key": "黄俊杰",
+   "year": 103,
+   "school": "國立臺灣大學",
+   "school_key": "国立台湾大学",
+   "dept": "圖書資訊學系",
+   "dept_key": "图书资讯学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p10",
+   "title_zh": "開放資料",
+   "title_zh_key": "开放资料",
+   "author": "蔡宜君",
+   "author_key": "蔡宜君",
+   "year": 110,
+   "school": "國立政治大學",
+   "school_key": "国立政治大学",
+   "dept": "社會學系",
+   "dept_key": "社会学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p11",
+   "title_zh": "電子書使用",
+   "title_zh_key": "电子书使用",
+   "author": "王小明",
+   "author_key": "王小明",
+   "year": 108,
+   "school": "國立臺灣師範大學",
+   "school_key": "国立台湾师范大学",
+   "dept": "大眾傳播研究所",
+   "dept_key": "大众传播研究所",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p12",
+   "title_zh": "館藏發展",
+   "title_zh_key": "馆藏发展",
+   "author": "周彬",
+   "author_key": "周彬",
+   "year": 105,
+   "school": "國立成功大學",
+   "school_key": "国立成功大学",
+   "dept": "歷史學系",
+   "dept_key": "历史学系",
+   "degree": "碩士"
+  },
+  {
+   "record_id": "ndltd:p13",
+   "title_zh": "圖書推廣",
+   "title_zh_key": "图书推广",
+   "author": "蔡宜君",
+   "author_key": "蔡宜君",
+   "year": 104,
+   "school": "國立臺灣師範大學",
+   "school_key": "国立台湾师范大学",
+   "dept": "大眾傳播研究所",
+   "dept_key": "大众传播研究所",
+   "degree": "碩士"
+  }
+ ],
+ "work_of": {
+  "ndltd:p01": "work:d7fd5e609973c5ed",
+  "ndltd:p02": "work:d7fd5e609973c5ed",
+  "ndltd:p03": "work:552ccbf56130ada2",
+  "ndltd:p04": "work:19a80a17e263e550",
+  "ndltd:p05": "work:2ae0c916fc1a8656",
+  "ndltd:p06": "work:db857eb00d196650",
+  "ndltd:p07": "work:1afbfb6d2bdc2b4c",
+  "ndltd:p08": "work:156989fdc612e52d",
+  "ndltd:p09": "work:eaaa1bb2138672bc",
+  "ndltd:p10": "work:d17f0ce6a29467a0",
+  "ndltd:p11": "work:01d3a1b5ab2834e5",
+  "ndltd:p12": "work:0117bb593cda1628",
+  "ndltd:p13": "work:9a5007382be0c659"
+ },
+ "members": {
+  "work:0117bb593cda1628": [
+   "ndltd:p12"
+  ],
+  "work:01d3a1b5ab2834e5": [
+   "ndltd:p11"
+  ],
+  "work:156989fdc612e52d": [
+   "ndltd:p08"
+  ],
+  "work:19a80a17e263e550": [
+   "ndltd:p04"
+  ],
+  "work:1afbfb6d2bdc2b4c": [
+   "ndltd:p07"
+  ],
+  "work:2ae0c916fc1a8656": [
+   "ndltd:p05"
+  ],
+  "work:552ccbf56130ada2": [
+   "ndltd:p03"
+  ],
+  "work:9a5007382be0c659": [
+   "ndltd:p13"
+  ],
+  "work:d17f0ce6a29467a0": [
+   "ndltd:p10"
+  ],
+  "work:d7fd5e609973c5ed": [
+   "ndltd:p01",
+   "ndltd:p02"
+  ],
+  "work:db857eb00d196650": [
+   "ndltd:p06"
+  ],
+  "work:eaaa1bb2138672bc": [
+   "ndltd:p09"
+  ]
+ },
+ "composites": [
+  {
+   "composite_id": "cmp:4001:1",
+   "host_doc_id": "4001",
+   "template": "T1",
+   "degree": "碩士",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "donors": {
+    "title": "ndltd:p01",
+    "author": "ndltd:p03",
+    "year": "ndltd:p01",
+    "venue": "ndltd:p03"
+   },
+   "works": {
+    "title": "work:d7fd5e609973c5ed",
+    "author": "work:552ccbf56130ada2",
+    "year": "work:d7fd5e609973c5ed",
+    "venue": "work:552ccbf56130ada2"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。"
+  },
+  {
+   "composite_id": "cmp:4001:2",
+   "host_doc_id": "4001",
+   "template": "T2",
+   "degree": "碩士",
+   "values": {
+    "title": "圖書推廣",
+    "author": "吳佩珊",
+    "year": 2020,
+    "school": "國立臺灣大學",
+    "dept": "圖書資訊學系",
+    "venue": "國立臺灣大學圖書資訊學系"
+   },
+   "donors": {
+    "title": "ndltd:p04",
+    "author": "ndltd:p08",
+    "year": "ndltd:p08",
+    "venue": "ndltd:p04"
+   },
+   "works": {
+    "title": "work:19a80a17e263e550",
+    "author": "work:156989fdc612e52d",
+    "year": "work:156989fdc612e52d",
+    "venue": "work:19a80a17e263e550"
+   },
+   "rendered": "吳佩珊（2020）。圖書推廣〔未出版之碩士論文〕。國立臺灣大學圖書資訊學系。"
+  },
+  {
+   "composite_id": "cmp:4002:1",
+   "host_doc_id": "4002",
+   "template": "T1",
+   "degree": "碩士",
+   "values": {
+    "title": "知識組織",
+    "author": "蔡宜君",
+    "year": 2015,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "donors": {
+    "title": "ndltd:p09",
+    "author": "ndltd:p10",
+    "year": "ndltd:p09",
+    "venue": "ndltd:p10"
+   },
+   "works": {
+    "title": "work:eaaa1bb2138672bc",
+    "author": "work:d17f0ce6a29467a0",
+    "year": "work:eaaa1bb2138672bc",
+    "venue": "work:d17f0ce6a29467a0"
+   },
+   "rendered": "蔡宜君（2015）。知識組織〔未出版之碩士論文〕。國立政治大學社會學系。"
+  },
+  {
+   "composite_id": "cmp:4002:2",
+   "host_doc_id": "4002",
+   "template": "T2",
+   "degree": "碩士",
+   "values": {
+    "title": "館藏發展",
+    "author": "王小明",
+    "year": 2020,
+    "school": "國立成功大學",
+    "dept": "歷史學系",
+    "venue": "國立成功大學歷史學系"
+   },
+   "donors": {
+    "title": "ndltd:p12",
+    "author": "ndltd:p11",
+    "year": "ndltd:p11",
+    "venue": "ndltd:p12"
+   },
+   "works": {
+    "title": "work:0117bb593cda1628",
+    "author": "work:01d3a1b5ab2834e5",
+    "year": "work:01d3a1b5ab2834e5",
+    "venue": "work:0117bb593cda1628"
+   },
+   "rendered": "王小明（2020）。館藏發展〔未出版之碩士論文〕。國立成功大學歷史學系。"
+  },
+  {
+   "composite_id": "cmp:4003:1",
+   "host_doc_id": "4003",
+   "template": "T1",
+   "degree": "碩士",
+   "values": {
+    "title": "資訊服務",
+    "author": "李大華",
+    "year": 2019,
+    "school": "國立成功大學",
+    "dept": "歷史學系",
+    "venue": "國立成功大學歷史學系"
+   },
+   "donors": {
+    "title": "ndltd:p07",
+    "author": "ndltd:p06",
+    "year": "ndltd:p07",
+    "venue": "ndltd:p06"
+   },
+   "works": {
+    "title": "work:1afbfb6d2bdc2b4c",
+    "author": "work:db857eb00d196650",
+    "year": "work:1afbfb6d2bdc2b4c",
+    "venue": "work:db857eb00d196650"
+   },
+   "rendered": "李大華（2019）。資訊服務〔未出版之碩士論文〕。國立成功大學歷史學系。"
+  }
+ ],
+ "rejected_selections": [
+  {
+   "selection_id": "rej:reuse",
+   "host_doc_id": "4002",
+   "template": "T1",
+   "A": "ndltd:p03",
+   "B": "ndltd:p12",
+   "used_works_before": [
+    "work:156989fdc612e52d",
+    "work:19a80a17e263e550",
+    "work:552ccbf56130ada2",
+    "work:d7fd5e609973c5ed"
+   ],
+   "expect_reason": "reuse_cap:work:552ccbf56130ada2",
+   "note": "W(p03) donated to cmp:4001:1; checked before the value filter",
+   "values": {
+    "title": "資訊行為",
+    "author": "周彬",
+    "year": 2019,
+    "school": "國立成功大學",
+    "dept": "歷史學系",
+    "venue": "國立成功大學歷史學系"
+   }
+  },
+  {
+   "selection_id": "rej:c4",
+   "host_doc_id": "4002",
+   "template": "T1",
+   "A": "ndltd:p04",
+   "B": "ndltd:p10",
+   "used_works_before": [],
+   "expect_reason": "single_work_error:ndltd:p13:other_work",
+   "note": "2 fields from p04 (author, venue) and from p10 (title, year), but only the venue differs from the non-selected p13 (title, author and year 2016 within p13 span {2015,2016} all equal)",
+   "values": {
+    "title": "圖書推廣",
+    "author": "蔡宜君",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   }
+  },
+  {
+   "selection_id": "rej:pm1year",
+   "host_doc_id": "4002",
+   "template": "T2",
+   "A": "ndltd:p07",
+   "B": "ndltd:p12",
+   "used_works_before": [],
+   "expect_reason": "single_work_error:ndltd:p07:selected_donor",
+   "note": "year from p12 prints 2017, within one year of p07 span {2018,2019}; venue from p07; so only the author differs from p07",
+   "values": {
+    "title": "資訊服務",
+    "author": "周彬",
+    "year": 2017,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   }
+  },
+  {
+   "selection_id": "rej:samevenue",
+   "host_doc_id": "4003",
+   "template": "T1",
+   "A": "ndltd:p03",
+   "B": "ndltd:p07",
+   "used_works_before": [],
+   "expect_reason": "single_work_error:ndltd:p03:selected_donor",
+   "note": "both donors share the venue, so title, year and venue all come from p03 and only the author differs",
+   "values": {
+    "title": "資訊行為",
+    "author": "林志明",
+    "year": 2019,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   }
+  },
+  {
+   "selection_id": "rej:sameauthor",
+   "host_doc_id": "4001",
+   "template": "T1",
+   "A": "ndltd:p01",
+   "B": "ndltd:p11",
+   "used_works_before": [],
+   "expect_reason": "same_author",
+   "note": "both by 王小明; rejected before the filter",
+   "values": {
+    "title": "圖書服務",
+    "author": "王小明",
+    "year": 2016,
+    "school": "國立臺灣師範大學",
+    "dept": "大眾傳播研究所",
+    "venue": "國立臺灣師範大學大眾傳播研究所"
+   }
+  },
+  {
+   "selection_id": "rej:sametitle",
+   "host_doc_id": "4002",
+   "template": "T2",
+   "A": "ndltd:p03",
+   "B": "ndltd:p05",
+   "used_works_before": [],
+   "expect_reason": "same_title",
+   "note": "both titled 資訊行為",
+   "values": {
+    "title": "資訊行為",
+    "author": "張志豪",
+    "year": 2021,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   }
+  }
+ ],
+ "date_inadmissible_example": {
+  "host_doc_id": "4003",
+  "host_year": 2019,
+  "record_id": "ndltd:p08",
+  "printed_year": 2020,
+  "note": "p08 prints 2020 > host 2019, so it is absent from L_h for host 4003"
+ },
+ "expected_diffs": {
+  "cmp:4001:1": {
+   "ndltd:p01": 2,
+   "ndltd:p02": 2,
+   "ndltd:p03": 2,
+   "ndltd:p04": 3,
+   "ndltd:p06": 3,
+   "ndltd:p07": 3,
+   "ndltd:p09": 3,
+   "ndltd:p10": 3,
+   "ndltd:p12": 3,
+   "ndltd:p13": 3
+  },
+  "cmp:4001:2": {
+   "ndltd:p01": 3,
+   "ndltd:p02": 3,
+   "ndltd:p03": 3,
+   "ndltd:p04": 2,
+   "ndltd:p05": 3,
+   "ndltd:p07": 3,
+   "ndltd:p08": 2,
+   "ndltd:p09": 3,
+   "ndltd:p10": 3,
+   "ndltd:p11": 3,
+   "ndltd:p13": 3
+  },
+  "cmp:4002:1": {
+   "ndltd:p01": 3,
+   "ndltd:p02": 3,
+   "ndltd:p03": 3,
+   "ndltd:p04": 3,
+   "ndltd:p06": 3,
+   "ndltd:p07": 3,
+   "ndltd:p09": 2,
+   "ndltd:p10": 2,
+   "ndltd:p12": 3,
+   "ndltd:p13": 2
+  },
+  "cmp:4002:2": {
+   "ndltd:p01": 3,
+   "ndltd:p02": 3,
+   "ndltd:p03": 3,
+   "ndltd:p05": 3,
+   "ndltd:p06": 3,
+   "ndltd:p07": 3,
+   "ndltd:p08": 3,
+   "ndltd:p10": 3,
+   "ndltd:p11": 2,
+   "ndltd:p12": 2
+  },
+  "cmp:4003:1": {
+   "ndltd:p03": 2,
+   "ndltd:p05": 3,
+   "ndltd:p06": 2,
+   "ndltd:p07": 2,
+   "ndltd:p08": 3,
+   "ndltd:p11": 3,
+   "ndltd:p12": 3
+  },
+  "rej:reuse": {
+   "ndltd:p03": 2,
+   "ndltd:p05": 2,
+   "ndltd:p06": 3,
+   "ndltd:p07": 3,
+   "ndltd:p08": 3,
+   "ndltd:p11": 3,
+   "ndltd:p12": 2
+  },
+  "rej:c4": {
+   "ndltd:p01": 3,
+   "ndltd:p02": 3,
+   "ndltd:p03": 3,
+   "ndltd:p04": 2,
+   "ndltd:p07": 3,
+   "ndltd:p09": 3,
+   "ndltd:p10": 2,
+   "ndltd:p12": 3,
+   "ndltd:p13": 1
+  },
+  "rej:pm1year": {
+   "ndltd:p01": 3,
+   "ndltd:p02": 3,
+   "ndltd:p03": 2,
+   "ndltd:p04": 3,
+   "ndltd:p07": 1,
+   "ndltd:p10": 3,
+   "ndltd:p12": 2,
+   "ndltd:p13": 3
+  },
+  "rej:samevenue": {
+   "ndltd:p03": 1,
+   "ndltd:p05": 2,
+   "ndltd:p07": 1,
+   "ndltd:p08": 3,
+   "ndltd:p10": 3,
+   "ndltd:p11": 3
+  },
+  "rej:sameauthor": {
+   "ndltd:p01": 1,
+   "ndltd:p02": 1,
+   "ndltd:p04": 3,
+   "ndltd:p08": 3,
+   "ndltd:p09": 3,
+   "ndltd:p11": 2,
+   "ndltd:p12": 3,
+   "ndltd:p13": 2
+  },
+  "rej:sametitle": {
+   "ndltd:p03": 2,
+   "ndltd:p05": 1,
+   "ndltd:p07": 3,
+   "ndltd:p08": 3,
+   "ndltd:p10": 2,
+   "ndltd:p11": 3
+  }
+ },
+ "expected": {
+  "bm25_rankings": {
+   "cmp:4001:1": {
+    "title_ranking": [
+     "ndltd:p01",
+     "ndltd:p02",
+     "ndltd:p07",
+     "ndltd:p04",
+     "ndltd:p13"
+    ],
+    "author_ranking": [
+     "ndltd:p03",
+     "ndltd:p06"
+    ],
+    "title_scores": {
+     "ndltd:p01": 3.371883,
+     "ndltd:p02": 3.371883,
+     "ndltd:p07": 1.098612,
+     "ndltd:p04": 0.747214,
+     "ndltd:p13": 0.747214
+    },
+    "author_scores": {
+     "ndltd:p03": 3.052113,
+     "ndltd:p06": 3.052113
+    },
+    "title_query": [
+     "书服",
+     "图书",
+     "服务"
+    ],
+    "author_query": [
+     "大华",
+     "李大"
+    ],
+    "title_df": {
+     "书服": 2,
+     "图书": 4,
+     "服务": 3
+    },
+    "author_df": {
+     "大华": 2,
+     "李大": 2
+    },
+    "avgdl": 9.0
+   },
+   "cmp:4001:2": {
+    "title_ranking": [
+     "ndltd:p04",
+     "ndltd:p13",
+     "ndltd:p01",
+     "ndltd:p02"
+    ],
+    "author_ranking": [
+     "ndltd:p08"
+    ],
+    "title_scores": {
+     "ndltd:p04": 3.799327,
+     "ndltd:p13": 3.799327,
+     "ndltd:p01": 0.747214,
+     "ndltd:p02": 0.747214
+    },
+    "author_scores": {
+     "ndltd:p08": 4.240527
+    },
+    "title_query": [
+     "书推",
+     "图书",
+     "推广"
+    ],
+    "author_query": [
+     "佩珊",
+     "吴佩"
+    ],
+    "title_df": {
+     "书推": 2,
+     "图书": 4,
+     "推广": 2
+    },
+    "author_df": {
+     "佩珊": 1,
+     "吴佩": 1
+    },
+    "avgdl": 9.0
+   },
+   "cmp:4002:1": {
+    "title_ranking": [
+     "ndltd:p09"
+    ],
+    "author_ranking": [
+     "ndltd:p10",
+     "ndltd:p13"
+    ],
+    "title_scores": {
+     "ndltd:p09": 6.360791
+    },
+    "author_scores": {
+     "ndltd:p10": 3.052113,
+     "ndltd:p13": 3.052113
+    },
+    "title_query": [
+     "知识",
+     "组织",
+     "识组"
+    ],
+    "author_query": [
+     "宜君",
+     "蔡宜"
+    ],
+    "title_df": {
+     "知识": 1,
+     "组织": 1,
+     "识组": 1
+    },
+    "author_df": {
+     "宜君": 2,
+     "蔡宜": 2
+    },
+    "avgdl": 9.0
+   },
+   "cmp:4002:2": {
+    "title_ranking": [
+     "ndltd:p12"
+    ],
+    "author_ranking": [
+     "ndltd:p01",
+     "ndltd:p02",
+     "ndltd:p11"
+    ],
+    "title_scores": {
+     "ndltd:p12": 6.663685
+    },
+    "author_scores": {
+     "ndltd:p01": 2.197225,
+     "ndltd:p02": 2.197225,
+     "ndltd:p11": 2.101693
+    },
+    "title_query": [
+     "发展",
+     "藏发",
+     "馆藏"
+    ],
+    "author_query": [
+     "小明",
+     "王小"
+    ],
+    "title_df": {
+     "发展": 1,
+     "藏发": 1,
+     "馆藏": 1
+    },
+    "author_df": {
+     "小明": 3,
+     "王小": 3
+    },
+    "avgdl": 9.0
+   },
+   "cmp:4003:1": {
+    "title_ranking": [
+     "ndltd:p07",
+     "ndltd:p01",
+     "ndltd:p02",
+     "ndltd:p03",
+     "ndltd:p05"
+    ],
+    "author_ranking": [
+     "ndltd:p03",
+     "ndltd:p06"
+    ],
+    "title_scores": {
+     "ndltd:p07": 4.317488,
+     "ndltd:p01": 1.098612,
+     "ndltd:p02": 1.098612,
+     "ndltd:p03": 1.098612,
+     "ndltd:p05": 1.098612
+    },
+    "author_scores": {
+     "ndltd:p03": 3.052113,
+     "ndltd:p06": 3.052113
+    },
+    "title_query": [
+     "服务",
+     "讯服",
+     "资讯"
+    ],
+    "author_query": [
+     "大华",
+     "李大"
+    ],
+    "title_df": {
+     "服务": 3,
+     "讯服": 1,
+     "资讯": 3
+    },
+    "author_df": {
+     "大华": 2,
+     "李大": 2
+    },
+    "avgdl": 9.0
+   }
+  },
+  "pools": {
+   "cmp:4001:1": [
+    "ndltd:p01",
+    "ndltd:p03",
+    "ndltd:p02",
+    "ndltd:p06",
+    "ndltd:p07",
+    "ndltd:p04",
+    "ndltd:p13"
+   ],
+   "cmp:4001:2": [
+    "ndltd:p04",
+    "ndltd:p08",
+    "ndltd:p13",
+    "ndltd:p01",
+    "ndltd:p02"
+   ],
+   "cmp:4002:1": [
+    "ndltd:p09",
+    "ndltd:p10",
+    "ndltd:p13"
+   ],
+   "cmp:4002:2": [
+    "ndltd:p12",
+    "ndltd:p01",
+    "ndltd:p02",
+    "ndltd:p11"
+   ],
+   "cmp:4003:1": [
+    "ndltd:p07",
+    "ndltd:p03",
+    "ndltd:p01",
+    "ndltd:p06",
+    "ndltd:p02",
+    "ndltd:p05"
+   ]
+  },
+  "gold_pool": {
+   "cmp:4001:1": {
+    "title": [
+     "ndltd:p01",
+     "ndltd:p02"
+    ],
+    "author": [
+     "ndltd:p03"
+    ],
+    "year": [
+     "ndltd:p01",
+     "ndltd:p02"
+    ],
+    "venue": [
+     "ndltd:p03"
+    ]
+   },
+   "cmp:4001:2": {
+    "title": [
+     "ndltd:p04"
+    ],
+    "author": [
+     "ndltd:p08"
+    ],
+    "year": [
+     "ndltd:p08"
+    ],
+    "venue": [
+     "ndltd:p04"
+    ]
+   },
+   "cmp:4002:1": {
+    "title": [
+     "ndltd:p09"
+    ],
+    "author": [
+     "ndltd:p10"
+    ],
+    "year": [
+     "ndltd:p09"
+    ],
+    "venue": [
+     "ndltd:p10"
+    ]
+   },
+   "cmp:4002:2": {
+    "title": [
+     "ndltd:p12"
+    ],
+    "author": [
+     "ndltd:p11"
+    ],
+    "year": [
+     "ndltd:p11"
+    ],
+    "venue": [
+     "ndltd:p12"
+    ]
+   },
+   "cmp:4003:1": {
+    "title": [
+     "ndltd:p07"
+    ],
+    "author": [
+     "ndltd:p06"
+    ],
+    "year": [
+     "ndltd:p07"
+    ],
+    "venue": [
+     "ndltd:p06"
+    ]
+   }
+  },
+  "gold_native": {
+   "cmp:4001:1": {
+    "title": [
+     "ndltd:p01",
+     "ndltd:p02"
+    ],
+    "author": [
+     "ndltd:p03"
+    ],
+    "year": [
+     "ndltd:p01",
+     "ndltd:p02"
+    ],
+    "venue": [
+     "ndltd:p03"
+    ]
+   },
+   "cmp:4001:2": {
+    "title": [
+     "ndltd:p04"
+    ],
+    "author": [
+     "ndltd:p08"
+    ],
+    "year": [
+     "ndltd:p08"
+    ],
+    "venue": [
+     "ndltd:p04"
+    ]
+   },
+   "cmp:4002:1": {
+    "title": [
+     "ndltd:p09"
+    ],
+    "author": [
+     "ndltd:p10"
+    ],
+    "year": [
+     "ndltd:p09"
+    ],
+    "venue": [
+     "ndltd:p10"
+    ]
+   },
+   "cmp:4002:2": {
+    "title": [
+     "ndltd:p12"
+    ],
+    "author": [
+     "ndltd:p11"
+    ],
+    "year": [
+     "ndltd:p11"
+    ],
+    "venue": [
+     "ndltd:p12"
+    ]
+   },
+   "cmp:4003:1": {
+    "title": [
+     "ndltd:p07"
+    ],
+    "author": [
+     "ndltd:p06"
+    ],
+    "year": [
+     "ndltd:p07"
+    ],
+    "venue": [
+     "ndltd:p06"
+    ]
+   }
+  },
+  "primary_mask": [
+   [
+    "cmp:4001:1",
+    "title"
+   ],
+   [
+    "cmp:4001:1",
+    "author"
+   ],
+   [
+    "cmp:4001:1",
+    "year"
+   ],
+   [
+    "cmp:4001:1",
+    "venue"
+   ],
+   [
+    "cmp:4001:2",
+    "title"
+   ],
+   [
+    "cmp:4001:2",
+    "author"
+   ],
+   [
+    "cmp:4001:2",
+    "year"
+   ],
+   [
+    "cmp:4001:2",
+    "venue"
+   ],
+   [
+    "cmp:4002:1",
+    "title"
+   ],
+   [
+    "cmp:4002:1",
+    "author"
+   ],
+   [
+    "cmp:4002:1",
+    "year"
+   ],
+   [
+    "cmp:4002:1",
+    "venue"
+   ],
+   [
+    "cmp:4002:2",
+    "title"
+   ],
+   [
+    "cmp:4002:2",
+    "author"
+   ],
+   [
+    "cmp:4002:2",
+    "year"
+   ],
+   [
+    "cmp:4002:2",
+    "venue"
+   ],
+   [
+    "cmp:4003:1",
+    "title"
+   ],
+   [
+    "cmp:4003:1",
+    "author"
+   ],
+   [
+    "cmp:4003:1",
+    "year"
+   ],
+   [
+    "cmp:4003:1",
+    "venue"
+   ]
+  ],
+  "n_primary": 20,
+  "pool_recall_by_type": {
+   "title": [
+    5,
+    5
+   ],
+   "author": [
+    5,
+    5
+   ],
+   "year": [
+    5,
+    5
+   ],
+   "venue": [
+    5,
+    5
+   ]
+  },
+  "value_ambiguity": {
+   "cmp:4001:1": {
+    "title": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "author": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p06"
+     ]
+    },
+    "year": {
+     "records": 2,
+     "works": 2,
+     "sharing": [
+      "ndltd:p04",
+      "ndltd:p13"
+     ]
+    },
+    "venue": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p07"
+     ]
+    }
+   },
+   "cmp:4001:2": {
+    "title": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p13"
+     ]
+    },
+    "author": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "year": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "venue": {
+     "records": 2,
+     "works": 1,
+     "sharing": [
+      "ndltd:p01",
+      "ndltd:p02"
+     ]
+    }
+   },
+   "cmp:4002:1": {
+    "title": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "author": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p13"
+     ]
+    },
+    "year": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p13"
+     ]
+    },
+    "venue": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    }
+   },
+   "cmp:4002:2": {
+    "title": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "author": {
+     "records": 2,
+     "works": 1,
+     "sharing": [
+      "ndltd:p01",
+      "ndltd:p02"
+     ]
+    },
+    "year": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "venue": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    }
+   },
+   "cmp:4003:1": {
+    "title": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    },
+    "author": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p03"
+     ]
+    },
+    "year": {
+     "records": 1,
+     "works": 1,
+     "sharing": [
+      "ndltd:p03"
+     ]
+    },
+    "venue": {
+     "records": 0,
+     "works": 0,
+     "sharing": []
+    }
+   }
+  },
+  "components": {
+   "component_of_composite": {
+    "cmp:4001:1": "h:4001",
+    "cmp:4001:2": "h:4001",
+    "cmp:4002:1": "h:4002",
+    "cmp:4002:2": "h:4002",
+    "cmp:4003:1": "h:4003"
+   },
+   "members": {
+    "h:4001": [
+     "h:4001",
+     "work:156989fdc612e52d",
+     "work:19a80a17e263e550",
+     "work:552ccbf56130ada2",
+     "work:d7fd5e609973c5ed"
+    ],
+    "h:4002": [
+     "h:4002",
+     "work:0117bb593cda1628",
+     "work:01d3a1b5ab2834e5",
+     "work:d17f0ce6a29467a0",
+     "work:eaaa1bb2138672bc"
+    ],
+    "h:4003": [
+     "h:4003",
+     "work:1afbfb6d2bdc2b4c",
+     "work:db857eb00d196650"
+    ]
+   },
+   "primary_counts": {
+    "h:4001": 8,
+    "h:4002": 8,
+    "h:4003": 4
+   },
+   "components_with_primary": 3,
+   "reuse_counts": {
+    "work:d7fd5e609973c5ed": 1,
+    "work:552ccbf56130ada2": 1,
+    "work:19a80a17e263e550": 1,
+    "work:156989fdc612e52d": 1,
+    "work:eaaa1bb2138672bc": 1,
+    "work:d17f0ce6a29467a0": 1,
+    "work:0117bb593cda1628": 1,
+    "work:01d3a1b5ab2834e5": 1,
+    "work:1afbfb6d2bdc2b4c": 1,
+    "work:db857eb00d196650": 1
+   }
+  },
+  "linker_scores": {
+   "cmp:4001:1": {
+    "ndltd:p01": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.075
+    },
+    "ndltd:p03": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p02": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.075
+    },
+    "ndltd:p06": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 0.1
+    },
+    "ndltd:p07": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p04": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.075
+    },
+    "ndltd:p13": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.1739
+    }
+   },
+   "cmp:4001:2": {
+    "ndltd:p04": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p08": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 1.0,
+     "venue": 0.32
+    },
+    "ndltd:p13": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 0.32
+    },
+    "ndltd:p01": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p02": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 1.0
+    }
+   },
+   "cmp:4002:1": {
+    "ndltd:p09": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.075
+    },
+    "ndltd:p10": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p13": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 1.0,
+     "venue": 0.1739
+    }
+   },
+   "cmp:4002:2": {
+    "ndltd:p12": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p01": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 0.075
+    },
+    "ndltd:p02": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 0.075
+    },
+    "ndltd:p11": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 1.0,
+     "venue": 0.1739
+    }
+   },
+   "cmp:4003:1": {
+    "ndltd:p07": {
+     "title": 1.0,
+     "author": 0.0,
+     "year": 1.0,
+     "venue": 0.1
+    },
+    "ndltd:p03": {
+     "title": 0.3333,
+     "author": 1.0,
+     "year": 1.0,
+     "venue": 0.1
+    },
+    "ndltd:p01": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 0.075
+    },
+    "ndltd:p06": {
+     "title": 0.0,
+     "author": 1.0,
+     "year": 0.0,
+     "venue": 1.0
+    },
+    "ndltd:p02": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.0,
+     "venue": 0.075
+    },
+    "ndltd:p05": {
+     "title": 0.3333,
+     "author": 0.0,
+     "year": 0.5,
+     "venue": 0.075
+    }
+   }
+  },
+  "rankings": {
+   "method": {
+    "cmp:4001:1": {
+     "title": [
+      "ndltd:p01"
+     ],
+     "author": [
+      "ndltd:p03"
+     ],
+     "year": [
+      "ndltd:p01"
+     ],
+     "venue": [
+      "ndltd:p03"
+     ]
+    },
+    "cmp:4001:2": {
+     "title": [
+      "ndltd:p13"
+     ],
+     "author": [
+      "ndltd:p08"
+     ],
+     "year": [
+      "ndltd:p08"
+     ],
+     "venue": [
+      "ndltd:p04"
+     ]
+    },
+    "cmp:4002:1": {
+     "title": [
+      "ndltd:p09"
+     ],
+     "author": [
+      "ndltd:p10"
+     ],
+     "year": [
+      "ndltd:p09"
+     ],
+     "venue": [
+      "ndltd:p10"
+     ]
+    },
+    "cmp:4002:2": {
+     "title": [
+      "ndltd:p12"
+     ],
+     "author": [],
+     "year": [
+      "ndltd:p11"
+     ],
+     "venue": [
+      "ndltd:p12"
+     ]
+    },
+    "cmp:4003:1": {
+     "title": [
+      "ndltd:p07"
+     ],
+     "author": [
+      "ndltd:p06"
+     ],
+     "year": [
+      "ndltd:p07"
+     ],
+     "venue": [
+      "ndltd:p06"
+     ]
+    }
+   },
+   "comparator": {
+    "cmp:4001:1": {
+     "title": [
+      "ndltd:p01",
+      "ndltd:p02"
+     ],
+     "author": [
+      "ndltd:p03",
+      "ndltd:p06"
+     ],
+     "year": [
+      "ndltd:p01",
+      "ndltd:p02",
+      "ndltd:p04",
+      "ndltd:p13"
+     ],
+     "venue": [
+      "ndltd:p03",
+      "ndltd:p07"
+     ]
+    },
+    "cmp:4001:2": {
+     "title": [
+      "ndltd:p04",
+      "ndltd:p13"
+     ],
+     "author": [
+      "ndltd:p08"
+     ],
+     "year": [
+      "ndltd:p08"
+     ],
+     "venue": [
+      "ndltd:p01",
+      "ndltd:p02",
+      "ndltd:p04"
+     ]
+    },
+    "cmp:4002:1": {
+     "title": [
+      "ndltd:p09"
+     ],
+     "author": [
+      "ndltd:p10",
+      "ndltd:p13"
+     ],
+     "year": [
+      "ndltd:p09",
+      "ndltd:p13"
+     ],
+     "venue": [
+      "ndltd:p10"
+     ]
+    },
+    "cmp:4002:2": {
+     "title": [
+      "ndltd:p12"
+     ],
+     "author": [
+      "ndltd:p01",
+      "ndltd:p02",
+      "ndltd:p11"
+     ],
+     "year": [
+      "ndltd:p11"
+     ],
+     "venue": [
+      "ndltd:p12"
+     ]
+    },
+    "cmp:4003:1": {
+     "title": [
+      "ndltd:p07"
+     ],
+     "author": [
+      "ndltd:p03",
+      "ndltd:p06"
+     ],
+     "year": [
+      "ndltd:p03",
+      "ndltd:p07",
+      "ndltd:p05"
+     ],
+     "venue": [
+      "ndltd:p06"
+     ]
+    }
+   }
+  },
+  "component_order": [
+   "h:4001",
+   "h:4002",
+   "h:4003"
+  ],
+  "paired_totals": [
+   [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  ],
+  "primary_stat": {
+   "method": "18/20",
+   "comparator": "20/20",
+   "delta": "-2/20",
+   "delta_float": -0.1
+  },
+  "secondary_stat": {
+   "method": "18/20",
+   "comparator": "20/20"
+  },
+  "per_type_primary": {
+   "title": {
+    "method": "4/5",
+    "comparator": "5/5"
+   },
+   "author": {
+    "method": "4/5",
+    "comparator": "5/5"
+   },
+   "year": {
+    "method": "5/5",
+    "comparator": "5/5"
+   },
+   "venue": {
+    "method": "5/5",
+    "comparator": "5/5"
+   }
+  },
+  "composite_exact": {
+   "primary_set": [
+    "cmp:4001:1",
+    "cmp:4001:2",
+    "cmp:4002:1",
+    "cmp:4002:2",
+    "cmp:4003:1"
+   ],
+   "indicator": {
+    "method": {
+     "cmp:4001:1": 1,
+     "cmp:4001:2": 0,
+     "cmp:4002:1": 1,
+     "cmp:4002:2": 0,
+     "cmp:4003:1": 1
+    },
+    "comparator": {
+     "cmp:4001:1": 1,
+     "cmp:4001:2": 0,
+     "cmp:4002:1": 1,
+     "cmp:4002:2": 0,
+     "cmp:4003:1": 0
+    }
+   },
+   "method": "3/5",
+   "comparator": "2/5",
+   "paired_totals_composite_unit": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ]
+  },
+  "title_author_primary": {
+   "method": "8/10",
+   "comparator": "10/10"
+  },
+  "decision_on_fixture": {
+   "method": "expected.rankings.method (the stipulated method, 3/5) vs expected.rankings.comparator (2/5), passed twice as the two comparators",
+   "primary": "composite_exact",
+   "delta": "+1/5",
+   "lb_one_sided_0975": 0.0,
+   "supported": false,
+   "delta_ge_010": true,
+   "note": "paired composite-unit totals expected.composite_exact.paired_totals_composite_unit: 8/27 of host resamples omit h:4003, so about 29.6% of bootstrap statistics are 0, the 2.5% quantile is 0 and lb > 0 fails although delta = +0.20; the evaluator must report `supported: false` here for any bootstrap seed"
+  },
+  "method_p9": {
+   "rule": "Cover = at most two pool records; objective (explained elements desc, records asc, sum of frozen linker field scores desc, sorted pool positions asc); inside the cover an explained element goes to the member with the higher field score (tie: earlier pool position); per-element list = assigned record first, then the rest of the pool by (field score desc, pool position asc); an element no cover member explains gets the per-field order",
+   "inputs": "values = frozen parser on `rendered` (identical to `values` here); equality = P1 predicates; field scores = expected.linker_scores; pool = expected.pools",
+   "cover": {
+    "cmp:4001:1": ["ndltd:p01", "ndltd:p03"],
+    "cmp:4001:2": ["ndltd:p04", "ndltd:p08"],
+    "cmp:4002:1": ["ndltd:p09", "ndltd:p10"],
+    "cmp:4002:2": ["ndltd:p12", "ndltd:p11"],
+    "cmp:4003:1": ["ndltd:p07", "ndltd:p06"]
+   },
+   "explained_count": {"cmp:4001:1": 4, "cmp:4001:2": 4, "cmp:4002:1": 4, "cmp:4002:2": 4, "cmp:4003:1": 4},
+   "tie_broken_by_position": {"cmp:4001:1": true, "cmp:4001:2": false, "cmp:4002:1": false, "cmp:4002:2": false, "cmp:4003:1": false},
+   "tie_note": "cmp:4001:1: {p01, p03} and {p02, p03} tie on (4 explained, 2 records, score sum 4.0); positions (0, 1) < (1, 2); p01 and p02 are the same work, so either is gold",
+   "assignment": {
+    "cmp:4001:1": {"title": "ndltd:p01", "author": "ndltd:p03", "year": "ndltd:p01", "venue": "ndltd:p03"},
+    "cmp:4001:2": {"title": "ndltd:p04", "author": "ndltd:p08", "year": "ndltd:p08", "venue": "ndltd:p04"},
+    "cmp:4002:1": {"title": "ndltd:p09", "author": "ndltd:p10", "year": "ndltd:p09", "venue": "ndltd:p10"},
+    "cmp:4002:2": {"title": "ndltd:p12", "author": "ndltd:p11", "year": "ndltd:p11", "venue": "ndltd:p12"},
+    "cmp:4003:1": {"title": "ndltd:p07", "author": "ndltd:p06", "year": "ndltd:p07", "venue": "ndltd:p06"}
+   },
+   "rankings": {
+    "cmp:4001:1": {
+     "title": ["ndltd:p01", "ndltd:p02", "ndltd:p07", "ndltd:p04", "ndltd:p13", "ndltd:p03", "ndltd:p06"],
+     "author": ["ndltd:p03", "ndltd:p06", "ndltd:p01", "ndltd:p02", "ndltd:p07", "ndltd:p04", "ndltd:p13"],
+     "year": ["ndltd:p01", "ndltd:p02", "ndltd:p04", "ndltd:p13", "ndltd:p03", "ndltd:p06", "ndltd:p07"],
+     "venue": ["ndltd:p03", "ndltd:p07", "ndltd:p13", "ndltd:p06", "ndltd:p01", "ndltd:p02", "ndltd:p04"]
+    },
+    "cmp:4001:2": {
+     "title": ["ndltd:p04", "ndltd:p13", "ndltd:p01", "ndltd:p02", "ndltd:p08"],
+     "author": ["ndltd:p08", "ndltd:p04", "ndltd:p13", "ndltd:p01", "ndltd:p02"],
+     "year": ["ndltd:p08", "ndltd:p04", "ndltd:p13", "ndltd:p01", "ndltd:p02"],
+     "venue": ["ndltd:p04", "ndltd:p01", "ndltd:p02", "ndltd:p08", "ndltd:p13"]
+    },
+    "cmp:4002:1": {
+     "title": ["ndltd:p09", "ndltd:p10", "ndltd:p13"],
+     "author": ["ndltd:p10", "ndltd:p13", "ndltd:p09"],
+     "year": ["ndltd:p09", "ndltd:p13", "ndltd:p10"],
+     "venue": ["ndltd:p10", "ndltd:p13", "ndltd:p09"]
+    },
+    "cmp:4002:2": {
+     "title": ["ndltd:p12", "ndltd:p01", "ndltd:p02", "ndltd:p11"],
+     "author": ["ndltd:p11", "ndltd:p01", "ndltd:p02", "ndltd:p12"],
+     "year": ["ndltd:p11", "ndltd:p12", "ndltd:p01", "ndltd:p02"],
+     "venue": ["ndltd:p12", "ndltd:p11", "ndltd:p01", "ndltd:p02"]
+    },
+    "cmp:4003:1": {
+     "title": ["ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p05", "ndltd:p06"],
+     "author": ["ndltd:p06", "ndltd:p03", "ndltd:p07", "ndltd:p01", "ndltd:p02", "ndltd:p05"],
+     "year": ["ndltd:p07", "ndltd:p03", "ndltd:p05", "ndltd:p01", "ndltd:p06", "ndltd:p02"],
+     "venue": ["ndltd:p06", "ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p05"]
+    }
+   },
+   "composite_exact": {
+    "indicator": {"cmp:4001:1": 1, "cmp:4001:2": 1, "cmp:4002:1": 1, "cmp:4002:2": 1, "cmp:4003:1": 1},
+    "score": "5/5",
+    "vs_comparator": "+3/5",
+    "paired_totals_composite_unit": [[[1, 1], [1, 0]], [[1, 1], [1, 0]], [[1, 0]]]
+   },
+   "element_k1": "20/20",
+   "element_k5": "20/20"
+  },
+  "equality_join": {
+   "rule": "`equality_join`: ordered pairs (A, B) of distinct pool records enumerated by (record_id(A), record_id(B)); T1 compatible = title(A) and author(B) exact keys, 學年(A)+1912 == year, venue(B) exact; T2 = title(A), author(B), 學年(B)+1912 == year, venue(A); the first compatible pair (T1 tested before T2) gives the assignment; per-element list = assigned record, then the pool in pool order; no compatible pair → pool order for every element, fallback flagged",
+   "first_compatible": {
+    "cmp:4001:1": ["ndltd:p01", "ndltd:p03", "T1"],
+    "cmp:4001:2": ["ndltd:p04", "ndltd:p08", "T2"],
+    "cmp:4002:1": ["ndltd:p09", "ndltd:p10", "T1"],
+    "cmp:4002:2": ["ndltd:p12", "ndltd:p11", "T2"],
+    "cmp:4003:1": ["ndltd:p07", "ndltd:p06", "T1"]
+   },
+   "fallback": {"cmp:4001:1": false, "cmp:4001:2": false, "cmp:4002:1": false, "cmp:4002:2": false, "cmp:4003:1": false},
+   "assignment_equals_method_p9": true,
+   "rankings": {
+    "cmp:4001:1": {
+     "title": ["ndltd:p01", "ndltd:p03", "ndltd:p02", "ndltd:p06", "ndltd:p07", "ndltd:p04", "ndltd:p13"],
+     "author": ["ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p06", "ndltd:p07", "ndltd:p04", "ndltd:p13"],
+     "year": ["ndltd:p01", "ndltd:p03", "ndltd:p02", "ndltd:p06", "ndltd:p07", "ndltd:p04", "ndltd:p13"],
+     "venue": ["ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p06", "ndltd:p07", "ndltd:p04", "ndltd:p13"]
+    },
+    "cmp:4001:2": {
+     "title": ["ndltd:p04", "ndltd:p08", "ndltd:p13", "ndltd:p01", "ndltd:p02"],
+     "author": ["ndltd:p08", "ndltd:p04", "ndltd:p13", "ndltd:p01", "ndltd:p02"],
+     "year": ["ndltd:p08", "ndltd:p04", "ndltd:p13", "ndltd:p01", "ndltd:p02"],
+     "venue": ["ndltd:p04", "ndltd:p08", "ndltd:p13", "ndltd:p01", "ndltd:p02"]
+    },
+    "cmp:4002:1": {
+     "title": ["ndltd:p09", "ndltd:p10", "ndltd:p13"],
+     "author": ["ndltd:p10", "ndltd:p09", "ndltd:p13"],
+     "year": ["ndltd:p09", "ndltd:p10", "ndltd:p13"],
+     "venue": ["ndltd:p10", "ndltd:p09", "ndltd:p13"]
+    },
+    "cmp:4002:2": {
+     "title": ["ndltd:p12", "ndltd:p01", "ndltd:p02", "ndltd:p11"],
+     "author": ["ndltd:p11", "ndltd:p12", "ndltd:p01", "ndltd:p02"],
+     "year": ["ndltd:p11", "ndltd:p12", "ndltd:p01", "ndltd:p02"],
+     "venue": ["ndltd:p12", "ndltd:p01", "ndltd:p02", "ndltd:p11"]
+    },
+    "cmp:4003:1": {
+     "title": ["ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p06", "ndltd:p02", "ndltd:p05"],
+     "author": ["ndltd:p06", "ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p05"],
+     "year": ["ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p06", "ndltd:p02", "ndltd:p05"],
+     "venue": ["ndltd:p06", "ndltd:p07", "ndltd:p03", "ndltd:p01", "ndltd:p02", "ndltd:p05"]
+    }
+   },
+   "composite_exact": {"score": "5/5", "vs_comparator": "+3/5"}
+  }
+ }
+}

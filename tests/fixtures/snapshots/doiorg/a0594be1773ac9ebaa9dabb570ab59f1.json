@@ -1,0 +1,16 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 404,
+  "meta": {},
+  "op": "resolve",
+  "query": {
+    "doi": "10.9999/does.not.exist.2026"
+  },
+  "records": [],
+  "retry_after_s": null,
+  "source": "doiorg",
+  "status": "no_match"
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citelink"
+version = "0.1.0"
+description = "Evidence-first citation linking tools"
+requires-python = ">=3.11"
+dependencies = [
+  "requests",
+  "opencc-python-reimplemented",
+]
+
+[project.scripts]
+citelink = "citelink.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["citelink*"]
+
+[tool.setuptools.package-data]
+citelink = ["data/*.json"]

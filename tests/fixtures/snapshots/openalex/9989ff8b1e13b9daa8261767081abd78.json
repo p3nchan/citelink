@@ -1,0 +1,169 @@
+{
+  "error": null,
+  "http_status": 200,
+  "meta": {},
+  "op": "search",
+  "query": {
+    "author": "Doe",
+    "per_page": 10,
+    "year": 2013
+  },
+  "records": [
+    {
+      "authors": [
+        "Exampleperson005"
+      ],
+      "doi": "10.9999/synthetic.search001",
+      "record_id": "openalex:W9000000112",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 260",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson019"
+      ],
+      "doi": "10.9999/synthetic.search002",
+      "record_id": "openalex:W9000000121",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 266",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson039",
+        "Exampleperson014",
+        "Exampleperson016",
+        "Exampleperson054",
+        "Exampleperson032",
+        "Exampleperson045"
+      ],
+      "doi": "10.9999/synthetic.search003",
+      "record_id": "openalex:W9000000118",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 268",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson028",
+        "Exampleperson009",
+        "Exampleperson024",
+        "Exampleperson063",
+        "Exampleperson061",
+        "Exampleperson010",
+        "Exampleperson021",
+        "Exampleperson052"
+      ],
+      "doi": "10.9999/synthetic.search004",
+      "record_id": "openalex:W9000000114",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 267",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson047",
+        "Exampleperson004",
+        "Exampleperson006",
+        "Exampleperson046"
+      ],
+      "doi": "10.9999/synthetic.search005",
+      "record_id": "openalex:W9000000119",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 258",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson030",
+        "Exampleperson056",
+        "Exampleperson036",
+        "Exampleperson044"
+      ],
+      "doi": "10.9999/synthetic.search006",
+      "record_id": "openalex:W9000000113",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 264",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson017",
+        "Exampleperson033"
+      ],
+      "doi": "10.9999/synthetic.search007",
+      "record_id": "openalex:W9000000111",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 259",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson029",
+        "Exampleperson020",
+        "Exampleperson048",
+        "Exampleperson062"
+      ],
+      "doi": "10.9999/synthetic.search008",
+      "record_id": "openalex:W9000000120",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 265",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson047",
+        "Exampleperson053",
+        "Exampleperson003",
+        "Exampleperson031",
+        "Exampleperson026",
+        "Exampleperson013",
+        "Exampleperson043"
+      ],
+      "doi": "10.9999/synthetic.search009",
+      "record_id": "openalex:W9000000116",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 262",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    },
+    {
+      "authors": [
+        "Exampleperson015",
+        "Exampleperson007",
+        "Exampleperson027"
+      ],
+      "doi": "10.9999/synthetic.search010",
+      "record_id": "openalex:W9000000117",
+      "source": "openalex",
+      "title": "Synthetic garden observation example 263",
+      "year": 2013,
+      "raw": {},
+      "url": null
+    }
+  ],
+  "retry_after_s": null,
+  "source": "openalex",
+  "status": "hit",
+  "body": null,
+  "headers": {},
+  "fetched_at": "2026-01-01T00:00:00Z"
+}

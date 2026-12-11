@@ -1,0 +1,292 @@
+{
+ "schema": "citelink.h1a.render-cases/1",
+ "note": "Hand cases for render.check_render. Every string is invented; none comes from the corpus.",
+ "cases": [
+  {
+   "case_id": "exact",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": true,
+   "expect_reason": null,
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "min_year",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（民105）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": true,
+   "expect_reason": null,
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "min_guo_year_city",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（民國105）。圖書服務（未出版碩士論文）。國立政治大學社會學系，臺北市。",
+   "expect_ok": true,
+   "expect_reason": null,
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "title_contains_year",
+   "values": {
+    "title": "2016年臺灣圖書館服務研究",
+    "author": "李大華",
+    "year": 2019,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2019）。2016年臺灣圖書館服務研究〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": true,
+   "expect_reason": null,
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "second_year_outside_title",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文，2018〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "preserve_year",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "year_printed_twice",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文，2016〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "preserve_year",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "wrong_year",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2017）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "preserve_year",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "title_char_changed",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服侍〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "preserve_title",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "author_changed",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大化（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "preserve_author",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "venue_split",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學，社會學系。",
+   "expect_ok": false,
+   "expect_reason": "parse_ok",
+   "expect_retry_useless": false,
+   "note": "preservation passes (norm_key drops the comma) but the frozen parser rejects punctuation inside the venue; the standard form parses, so a retry can help"
+  },
+  {
+   "case_id": "venue_reordered",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。社會學系，國立政治大學。",
+   "expect_ok": false,
+   "expect_reason": "preserve_venue",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "second_author",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華、王小明（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "residual",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "foreign_city",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務。國立政治大學社會學系碩士論文，未出版，上海市。",
+   "expect_ok": false,
+   "expect_reason": "residual",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "page_note",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系，共120頁。",
+   "expect_ok": false,
+   "expect_reason": "preserve_year",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "url",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。國立政治大學社會學系。https://hdl.handle.net/11296/abc",
+   "expect_ok": false,
+   "expect_reason": "format",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "two_lines",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。圖書服務〔未出版之碩士論文〕。\n國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "format",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "parser_rejects_style",
+   "values": {
+    "title": "圖書服務",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華，2016，圖書服務，國立政治大學社會學系碩士論文。",
+   "expect_ok": false,
+   "expect_reason": "parse_ok",
+   "expect_retry_useless": false
+  },
+  {
+   "case_id": "parser_rejects_title_paren_year",
+   "values": {
+    "title": "臺灣選舉研究（2014）",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。臺灣選舉研究（2014）〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "parse_ok",
+   "expect_retry_useless": true
+  },
+  {
+   "case_id": "parser_rejects_title_degree_mark",
+   "values": {
+    "title": "碩士論文寫作研究",
+    "author": "李大華",
+    "year": 2016,
+    "school": "國立政治大學",
+    "dept": "社會學系",
+    "venue": "國立政治大學社會學系"
+   },
+   "rendered": "李大華（2016）。碩士論文寫作研究〔未出版之碩士論文〕。國立政治大學社會學系。",
+   "expect_ok": false,
+   "expect_reason": "parse_ok",
+   "expect_retry_useless": true
+  }
+ ]
+}

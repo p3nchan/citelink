@@ -1,0 +1,56 @@
+{
+  "schema": "citelink.citetracer-fixture/1",
+  "pool_record": {
+    "record_id": "ndltd:toy", "title_zh": "圖書服務", "title_en": "Library services",
+    "author": "王小明", "學年": 104, "school": "國立臺灣大學", "dept": "圖書資訊學系", "degree": "碩士"
+  },
+  "mapped": {
+    "record_id": "ndltd:toy", "title": "圖書服務", "authors": ["王小明"],
+    "year": 2016, "venue": "國立臺灣大學圖書資訊學系"
+  },
+  "classifier_response": {
+    "authors": {"overall": "r2_initial", "reason": "Canned same-person formatting verdict"},
+    "venue": {"overall": "alias", "reason": "Canned organization alias verdict"},
+    "publisher": {"overall": "exact", "reason": "Both empty"}
+  },
+  "different_response": {
+    "authors": {"overall": "h2_error", "reason": "Different people"},
+    "venue": {"overall": "different", "reason": "Different organizations"},
+    "publisher": {"overall": "exact", "reason": "Both empty"}
+  },
+  "ranking_cases": [
+    {
+      "name": "status", "element": "title", "pool": ["a", "z", "m"],
+      "comparisons": {
+        "a": {"title": ["mismatch", 1.0], "author": "match", "year": "match", "venue": ["match", 1.0]},
+        "z": {"title": ["candidate_missing", 0.0], "author": "mismatch", "year": "mismatch", "venue": ["mismatch", 0.0]},
+        "m": {"title": ["match", 0.0], "author": "mismatch", "year": "mismatch", "venue": ["mismatch", 0.0]}
+      },
+      "expected": ["m", "z", "a"]
+    },
+    {
+      "name": "numeric", "element": "title", "pool": ["a", "z"],
+      "comparisons": {
+        "a": {"title": ["match", 0.5], "author": "match", "year": "match", "venue": ["match", 1.0]},
+        "z": {"title": ["match", 0.9], "author": "mismatch", "year": "mismatch", "venue": ["mismatch", 0.0]}
+      },
+      "expected": ["z", "a"]
+    },
+    {
+      "name": "aggregate", "element": "venue", "pool": ["a", "z"],
+      "comparisons": {
+        "a": {"title": ["mismatch", 0.2], "author": "mismatch", "year": "mismatch", "venue": ["match", 0.8]},
+        "z": {"title": ["mismatch", 0.2], "author": "match", "year": "match", "venue": ["match", 0.8]}
+      },
+      "expected": ["z", "a"]
+    },
+    {
+      "name": "record_id", "element": "author", "pool": ["z", "a"],
+      "comparisons": {
+        "z": {"title": ["match", 0.8], "author": "match", "year": "match", "venue": ["match", 0.8]},
+        "a": {"title": ["match", 0.8], "author": "match", "year": "match", "venue": ["match", 0.8]}
+      },
+      "expected": ["a", "z"]
+    }
+  ]
+}

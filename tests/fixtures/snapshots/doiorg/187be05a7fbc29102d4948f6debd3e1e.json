@@ -1,0 +1,32 @@
+{
+  "error": null,
+  "http_status": 200,
+  "meta": {},
+  "op": "resolve",
+  "query": {
+    "doi": "10.9999/synthetic.paper002"
+  },
+  "records": [
+    {
+      "authors": [
+        "Exampleperson008"
+      ],
+      "doi": "10.9999/synthetic.paper002",
+      "metadata_available": true,
+      "raw": {},
+      "record_id": "doiorg:10.9999/synthetic.paper002",
+      "source": "doiorg",
+      "title": "Synthetic garden observation example 269",
+      "type": "journal-article",
+      "url": null,
+      "venue": "Imaginary Paperbridge Example Journal",
+      "year": 2006
+    }
+  ],
+  "retry_after_s": null,
+  "source": "doiorg",
+  "status": "hit",
+  "body": null,
+  "headers": {},
+  "fetched_at": "2026-01-01T00:00:00Z"
+}

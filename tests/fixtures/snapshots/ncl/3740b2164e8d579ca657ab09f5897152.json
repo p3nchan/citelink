@@ -1,0 +1,38 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {},
+  "op": "search",
+  "query": {
+    "cql": "alma.title all \"合成紙船觀測案例206研究\""
+  },
+  "records": [
+    {
+      "authors": [
+        "王禾松"
+      ],
+      "doi": null,
+      "metadata_available": true,
+      "raw": {
+        "titles": [
+          "合成紙船觀測案例206研究",
+          "Synthetic garden observation example 270"
+        ],
+        "is_thesis": true
+      },
+      "record_id": "ncl:9000000098",
+      "source": "ncl",
+      "title": "合成紙船觀測案例206研究",
+      "type": "thesis",
+      "url": null,
+      "venue": null,
+      "year": 2013
+    }
+  ],
+  "retry_after_s": null,
+  "source": "ncl",
+  "status": "hit"
+}

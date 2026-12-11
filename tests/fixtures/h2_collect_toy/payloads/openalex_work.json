@@ -1,0 +1,27 @@
+{
+  "id": "https://openalex.org/W0000000001",
+  "doi": "https://doi.org/10.1234/toy.2015.001",
+  "display_name": "An invented toy title for testing",
+  "publication_year": 2015,
+  "type": "article",
+  "authorships": [
+    {
+      "author": {
+        "display_name": "J. Doe"
+      }
+    },
+    {
+      "author": {
+        "display_name": "R. Roe"
+      }
+    }
+  ],
+  "primary_location": {
+    "source": {
+      "display_name": "Journal of Toy Studies"
+    }
+  },
+  "ids": {
+    "doi": "https://doi.org/10.1234/toy.2015.001"
+  }
+}

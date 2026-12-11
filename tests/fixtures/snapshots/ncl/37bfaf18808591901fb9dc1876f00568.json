@@ -1,0 +1,16 @@
+{
+  "body": null,
+  "error": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "headers": {},
+  "http_status": 200,
+  "meta": {},
+  "op": "search",
+  "query": {
+    "cql": "alma.title=\"合成紙船對台北模型花園之影響ZZQX2026\""
+  },
+  "records": [],
+  "retry_after_s": null,
+  "source": "ncl",
+  "status": "no_match"
+}

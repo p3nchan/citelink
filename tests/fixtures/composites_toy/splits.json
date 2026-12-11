@@ -1,0 +1,23 @@
+{
+ "schema": "citelink.splits/1",
+ "dev": [
+  {
+   "doc_id": "7001"
+  }
+ ],
+ "cal": [
+  {
+   "doc_id": "7002",
+   "citations": [
+    1
+   ]
+  }
+ ],
+ "test": [
+  {
+   "doc_id": "7003",
+   "idx": 1,
+   "band": "index"
+  }
+ ]
+}

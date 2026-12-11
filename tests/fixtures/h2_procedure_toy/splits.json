@@ -1,0 +1,303 @@
+{
+  "schema": "citelink.splits/1",
+  "seed": 7,
+  "dev": [
+    {
+      "doc_id": "d01",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d02",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d03",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d04",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d05",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d06",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d07",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d08",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d09",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d10",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d11",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d12",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d13",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d14",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d15",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d16",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d17",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d18",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d19",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d20",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d21",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d22",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d23",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d24",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d25",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d26",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d27",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d28",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d29",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d30",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d31",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d32",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d33",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d34",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d35",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d36",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d37",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d38",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d39",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d40",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d41",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d42",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d43",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d44",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d45",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d46",
+      "reasons": [
+        "sample"
+      ]
+    },
+    {
+      "doc_id": "d47",
+      "reasons": [
+        "sample"
+      ]
+    }
+  ],
+  "cal": [
+    {
+      "doc_id": "cx1",
+      "citations": [
+        1
+      ]
+    }
+  ],
+  "test": [
+    {
+      "doc_id": "tx1",
+      "idx": 1,
+      "band": "index"
+    }
+  ]
+}

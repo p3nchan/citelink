@@ -1,0 +1,434 @@
+{
+  "schema": "thesis-h2-fixture/1",
+  "purpose": "Hand-computed toy cases for the H2 procedure: support predicates, Passed, the score s(c), the ordered decision table, the threshold rule, and the production caller. Every score case is a frozen-linker SupportMap reduced to the fields the H2 code reads; records listed under an element are exactly the records whose element score meets the frozen support threshold (title 0.85, author 0.5, year 0.5, venue 0.85), as citelink.linker.ElementSupport.records lists them with LinkerConfig(top_k=1000000). All strings are invented; no corpus citation appears here.",
+  "linker_config": {"title_support": 0.85, "author_support": 0.5, "year_support": 0.5, "venue_support": 0.85, "top_k": 1000000},
+  "verdict_classes": {"Passed": "passed", "Suspected composite": "accuse", "Unsupported (searched)": "accuse", "Warning – unparsed": "warning", "Warning – no evidence": "warning", "Warning – partial match": "warning"},
+  "score_cases": [
+    {
+      "id": "S01_passed_precedence",
+      "note": "r1 supports title, author and year; two junk records would form a title/author split. Passed wins by row order; s(c) is 0 anyway because r1 is in both the title set and the author set.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例海鎮觀光之研究", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:aaaa02", "source": "ndltd", "score": 0.9}]},
+          "author": {"value": "王小明", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}, {"record_id": "ncl:900001", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2016, "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立臺灣大學地理環境資源學系", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 3, "split": false, "s": 0.0, "verdict": "Passed", "class": "passed"}
+    },
+    {
+      "id": "S02_passed_venue_variant",
+      "note": "Title 0.95 (subtitle dropped, contains rule), author exact, year off by one 學年 (0.5), venue unsupported (department renamed). Passed: venue is reported, not required.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "no_match"},
+        "full_tuple": {"status": "witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例海鎮觀光之研究：以東港為例", "records": [{"record_id": "ndltd:bbbb01", "source": "ndltd", "score": 0.95}]},
+          "author": {"value": "王小明", "records": [{"record_id": "ndltd:bbbb01", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2017, "records": [{"record_id": "ndltd:bbbb01", "source": "ndltd", "score": 0.5}]},
+          "venue": {"value": "國立臺灣大學地理學研究所", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 3, "split": false, "s": 0.0, "verdict": "Passed", "class": "passed", "venue_supported": false}
+    },
+    {
+      "id": "S03_composite_T1",
+      "note": "Template T1: title and year from work A (r1), author and venue from work B (r2). Two records, two elements each, disjoint, all scores exact. U = 4, q = 1 → s = 4 − 1 + 1 = 4.0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2018, "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "verdict": "Suspected composite", "class": "accuse", "distinct_works": 2}
+    },
+    {
+      "id": "S04_composite_T2",
+      "note": "Template T2: title and venue from A (r1), author and year from B (r2). s = 4.0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:dddd01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ncl:900002", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2012, "records": [{"record_id": "ncl:900002", "source": "ncl", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": [{"record_id": "ndltd:dddd01", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "verdict": "Suspected composite", "class": "accuse", "distinct_works": 2}
+    },
+    {
+      "id": "S05_composite_author_donor_partial",
+      "note": "Title and year from A (r1); the author is supported by a same-name record (r2) that supports nothing else (the venue donor was not found). U = 3, q = 1 → s = 3.0. Not accused at t = 3.5; accused at t_alt = 2.5.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:eeee01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ndltd:eeee09", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2018, "records": [{"record_id": "ndltd:eeee01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": []}
+        }
+      },
+      "t": 3.5,
+      "t_alt": 2.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 3.0, "verdict": "Warning – partial match", "class": "warning", "verdict_at_t_alt": "Suspected composite"}
+    },
+    {
+      "id": "S06_composite_inexact_title",
+      "note": "As S03 but the title record scores 0.9 (rendering changed one character). U = 4, q = (0.9 + 1 + 1 + 1)/4 = 0.975 → s = 3.975. Shows the tie-break digits.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:ffff01", "source": "ndltd", "score": 0.9}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ndltd:ffff02", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2018, "records": [{"record_id": "ndltd:ffff01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": [{"record_id": "ndltd:ffff02", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 3.975, "verdict": "Suspected composite", "class": "accuse"}
+    },
+    {
+      "id": "S07_genuine_with_error_author",
+      "note": "The invented thesis (r1) matches title, year and venue; the printed author is wrong and a same-name record (r2) also matches the year by chance. One record explains three elements → single-work reading → s = 0. This is the manual's rule 5 case (genuine_with_error(author)); the verdict must not accuse.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋模型的配色觀測研究", "records": [{"record_id": "ndltd:gggg01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "林安禾", "records": [{"record_id": "ndltd:gggg07", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2020, "records": [{"record_id": "ndltd:gggg01", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:gggg07", "source": "ndltd", "score": 0.5}]},
+          "venue": {"value": "淡江大學紙橋模型研究所", "records": [{"record_id": "ndltd:gggg01", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 3, "split": true, "s": 0.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S08_genuine_with_error_year",
+      "note": "The invented thesis (r1) matches title, author and venue; the printed year is two years off (year unsupported). Not Passed; r1 is in both the title set and the author set → not split → s = 0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋模型的配色觀測研究", "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]},
+          "author": {"value": "林安竹", "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2022, "records": []},
+          "venue": {"value": "淡江大學紙橋模型研究所", "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 3, "split": false, "s": 0.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S09_genuine_title_variant_below_threshold",
+      "note": "Found through the author query: r1 matches author, year and venue, but the printed title is too different (score below 0.85, so r1 is not in the title list). Title set empty → s = 0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "紙橋模型的配色記錄", "records": []},
+          "author": {"value": "林安竹", "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2021, "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]},
+          "venue": {"value": "淡江大學紙橋模型研究所", "records": [{"record_id": "ncl:900003", "source": "ncl", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 3, "split": false, "s": 0.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S10_not_found_empty",
+      "note": "Both channels searched, nothing returned (pre-2014 coverage gap). Search succeeded, no support at all → s = 0 → Warning – partial match. Absence of evidence is never accusatory under this score.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "no_match", "ncl": "no_match"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例鹽晶聚落之變遷", "records": []},
+          "author": {"value": "陳阿土", "records": []},
+          "year": {"value": 2003, "records": []},
+          "venue": {"value": "國立成功大學歷史學系", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 0, "split": false, "s": 0.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S11_not_found_with_junk",
+      "note": "Not found, but the pool holds a same-name author (r1) and a same-year same-department thesis (r2). Title set empty → s = 0. (The deficit formula F0 = best two-record union − best single record would give 3 − 2 = 1 here, a positive suspicion for a genuine citation that was simply not found; this case is why F0 is rejected.)",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例鹽晶聚落之變遷", "records": []},
+          "author": {"value": "陳阿土", "records": [{"record_id": "ndltd:hhhh05", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2003, "records": [{"record_id": "ncl:900010", "source": "ncl", "score": 1.0}]},
+          "venue": {"value": "國立成功大學歷史學系", "records": [{"record_id": "ncl:900010", "source": "ncl", "score": 0.85}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 2, "split": false, "s": 0.0, "s_deficit_F0": 1, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S12_ncl_record_without_502_year_off",
+      "note": "The invented thesis (NCL, no 502 field) matches title and author; its year is two off and its venue is unknown. A random record (r2) matches year and venue. best1 = 2 and the union is 4, but title and author sit in the same record → not split → s = 0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "no_match", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例米星價格之研究", "records": [{"record_id": "ncl:900011", "source": "ncl", "score": 1.0}]},
+          "author": {"value": "林月娥", "records": [{"record_id": "ncl:900011", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 1998, "records": [{"record_id": "ncl:900012", "source": "ncl", "score": 1.0}]},
+          "venue": {"value": "國立臺灣師範大學歷史學系", "records": [{"record_id": "ncl:900012", "source": "ncl", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 2, "split": false, "s": 0.0, "s_deficit_F0": 2, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S13_required_channel_ncl_error",
+      "note": "NCL returned error after retries. Even though r1 would Pass, row 2 fires first: Warning – no evidence.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "error"},
+        "full_tuple": {"status": "incomplete"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例海鎮觀光之研究", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "王小明", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2016, "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立臺灣大學地理環境資源學系", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 3, "split": false, "s": 0.0, "search_succeeded": false, "verdict": "Warning – no evidence", "class": "warning"}
+    },
+    {
+      "id": "S14_required_channel_ndltd_error",
+      "note": "NDLTD (local index) failed; NCL hit. Warning – no evidence.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "error", "ncl": "hit"},
+        "full_tuple": {"status": "incomplete"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例海鎮觀光之研究", "records": [{"record_id": "ncl:900020", "source": "ncl", "score": 1.0}]},
+          "author": {"value": "王小明", "records": [{"record_id": "ncl:900020", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2016, "records": [{"record_id": "ncl:900020", "source": "ncl", "score": 1.0}]},
+          "venue": {"value": "國立臺灣大學地理環境資源學系", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 3, "split": false, "s": 0.0, "search_succeeded": false, "verdict": "Warning – no evidence", "class": "warning"}
+    },
+    {
+      "id": "S15_rate_limited_is_not_success",
+      "note": "NCL rate_limited (429) with the composite pattern of S03. Warning – no evidence; the composite is not accused because the search did not succeed.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "rate_limited"},
+        "full_tuple": {"status": "incomplete"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2018, "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "search_succeeded": false, "verdict": "Warning – no evidence", "class": "warning"}
+    },
+    {
+      "id": "S16_parse_fails",
+      "note": "The frozen parser rejected the string (parse_ok false). Whatever the linker would have found, the verdict is Warning – unparsed (row 1). The support map here is what a caller must never consult.",
+      "parse_ok": false,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例海鎮觀光之研究", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "王小明", "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2016, "records": [{"record_id": "ndltd:aaaa01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立臺灣大學地理環境資源學系", "records": []}
+        }
+      },
+      "t": 0.0,
+      "expected": {"verdict": "Warning – unparsed", "class": "warning"}
+    },
+    {
+      "id": "S17_taiwan_school_containing_中國",
+      "note": "中國文化大學 is Taiwanese. The linker's geography flag says out_of_frame; the table ignores it. r1 supports all four → Passed.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "out_of_frame"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例雲島遊憩之研究", "records": [{"record_id": "ndltd:iiii01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "張美玲", "records": [{"record_id": "ndltd:iiii01", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2019, "records": [{"record_id": "ndltd:iiii01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "中國文化大學觀光事業學系", "records": [{"record_id": "ndltd:iiii01", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 4, "split": false, "s": 0.0, "verdict": "Passed", "class": "passed", "venue_supported": true}
+    },
+    {
+      "id": "S18_tie_at_threshold",
+      "note": "The composite pattern of S03 (s = 4.0) with t = 4.0: accusation needs s > t strictly, so this is Warning – partial match. This is what happens to every composite when one calibration genuine citation scores 4.0 under β = 1%.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例水珠管理之研究", "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "李大華", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2018, "records": [{"record_id": "ndltd:cccc01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立成功大學都市計劃學系", "records": [{"record_id": "ndltd:cccc02", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 4.0,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S19_best_pair_is_chosen",
+      "note": "Two title records: r1 (0.86, nothing else) and r2 (1.0 + year); one author record r3 (author + venue). The pair (r2, r3) gives U = 4, q = 1 → s = 4.0; the pair (r1, r3) would give U = 3, q = 0.9533. The maximum over pairs is taken.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例書帆策略之研究", "records": [{"record_id": "ndltd:jjjj01", "source": "ndltd", "score": 0.86}, {"record_id": "ndltd:jjjj02", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "吳志明", "records": [{"record_id": "ndltd:jjjj03", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2020, "records": [{"record_id": "ndltd:jjjj02", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立屏東大學教育學系", "records": [{"record_id": "ndltd:jjjj03", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "verdict": "Suspected composite", "class": "accuse"}
+    },
+    {
+      "id": "S20_common_name_many_author_records",
+      "note": "Title and year from r1; five same-name records support the author, one of them (r4) also supports the venue. Best pair (r1, r4): U = 4, q = 1 → s = 4.0. With top_k = 20 truncation this list is complete; the registered config removes the cap so that a Passed record can never drop out of a long author list.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例星村認同之研究", "records": [{"record_id": "ndltd:kkkk01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "陳志豪", "records": [{"record_id": "ndltd:kkkk02", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:kkkk03", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:kkkk04", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:kkkk05", "source": "ndltd", "score": 1.0}, {"record_id": "ncl:900030", "source": "ncl", "score": 1.0}]},
+          "year": {"value": 2021, "records": [{"record_id": "ndltd:kkkk01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立暨南國際大學東南亞學系", "records": [{"record_id": "ndltd:kkkk04", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.5,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 4.0, "verdict": "Suspected composite", "class": "accuse"}
+    },
+    {
+      "id": "S21_third_record_explains_three",
+      "note": "Composite-like pair (r1: title + venue; r2: author + year) but a third record r3 matches author, year and venue: a real thesis by this author at this venue in this year exists with another title, so the single-work reading (title error) is available → best1 = 3 → s = 0.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例星村認同之研究", "records": [{"record_id": "ndltd:llll01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": "陳志豪", "records": [{"record_id": "ndltd:llll02", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:llll03", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2021, "records": [{"record_id": "ndltd:llll02", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:llll03", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立暨南國際大學東南亞學系", "records": [{"record_id": "ndltd:llll01", "source": "ndltd", "score": 1.0}, {"record_id": "ndltd:llll03", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": false, "best1": 3, "split": true, "s": 0.0, "verdict": "Warning – partial match", "class": "warning"}
+    },
+    {
+      "id": "S22_two_authors_half_score_passes",
+      "note": "The parser read two authors; the record carries one of them, so score_author = mean(1, 0) = 0.5, which meets the 0.5 support threshold. Title 1.0, year 1.0 → Passed.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "no_match"},
+        "full_tuple": {"status": "witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例墨泉成本之分析", "records": [{"record_id": "ndltd:mmmm01", "source": "ndltd", "score": 1.0}]},
+          "author": {"value": ["黃建國", "林正雄"], "records": [{"record_id": "ndltd:mmmm01", "source": "ndltd", "score": 0.5}]},
+          "year": {"value": 2014, "records": [{"record_id": "ndltd:mmmm01", "source": "ndltd", "score": 1.0}]},
+          "venue": {"value": "國立中興大學環境工程學系", "records": [{"record_id": "ndltd:mmmm01", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 0.0,
+      "expected": {"passed": true, "best1": 4, "split": false, "s": 0.0, "verdict": "Passed", "class": "passed"}
+    },
+    {
+      "id": "S23_split_with_half_scores",
+      "note": "Split pattern where the author donor's year is off by one (0.5) and the title is 0.9: r1 title 0.9 + venue 1.0; r2 author 1.0 + year 0.5. U = 4, q = (0.9 + 1.0 + 0.5 + 1.0)/4 = 0.85 → s = 3.85.",
+      "parse_ok": true,
+      "support_map": {
+        "channels": {"ndltd": "hit", "ncl": "hit"},
+        "full_tuple": {"status": "no_witness"},
+        "elements": {
+          "title": {"value": "虛構紙橋示例墨泉成本之分析", "records": [{"record_id": "ndltd:nnnn01", "source": "ndltd", "score": 0.9}]},
+          "author": {"value": "黃建國", "records": [{"record_id": "ndltd:nnnn02", "source": "ndltd", "score": 1.0}]},
+          "year": {"value": 2014, "records": [{"record_id": "ndltd:nnnn02", "source": "ndltd", "score": 0.5}]},
+          "venue": {"value": "國立中興大學環境工程學系", "records": [{"record_id": "ndltd:nnnn01", "source": "ndltd", "score": 1.0}]}
+        }
+      },
+      "t": 3.9,
+      "expected": {"passed": false, "best1": 2, "split": true, "s": 3.85, "verdict": "Warning – partial match", "class": "warning"}
+    }
+  ],
+  "table_cases": [
+    {"id": "T01_row5_unsupported_searched_injected", "note": "Row 5 exercised with an injected score: one record supports title and author (title set and author set intersect), yet s > t. Under the frozen score this cannot happen (s would be 0); the table code must still return Unsupported (searched).", "parse_ok": true, "search_succeeded": true, "passed": false, "split_disjoint": false, "s": 5.0, "t": 4.0, "expected_verdict": "Unsupported (searched)", "expected_class": "accuse"},
+    {"id": "T02_parse_before_search", "parse_ok": false, "search_succeeded": false, "passed": false, "split_disjoint": false, "s": 0.0, "t": 0.0, "expected_verdict": "Warning – unparsed", "expected_class": "warning"},
+    {"id": "T03_search_before_passed", "parse_ok": true, "search_succeeded": false, "passed": true, "split_disjoint": false, "s": 0.0, "t": 0.0, "expected_verdict": "Warning – no evidence", "expected_class": "warning"},
+    {"id": "T04_passed_before_score", "parse_ok": true, "search_succeeded": true, "passed": true, "split_disjoint": true, "s": 9.0, "t": 0.0, "expected_verdict": "Passed", "expected_class": "passed"},
+    {"id": "T05_infinite_threshold", "parse_ok": true, "search_succeeded": true, "passed": false, "split_disjoint": true, "s": 4.0, "t": "inf", "expected_verdict": "Warning – partial match", "expected_class": "warning"},
+    {"id": "T06_zero_threshold_smallest_positive_score", "note": "If every calibration genuine score is 0, t = 0 and the smallest positive score is accusatory.", "parse_ok": true, "search_succeeded": true, "passed": false, "split_disjoint": true, "s": 1.5001, "t": 0.0, "expected_verdict": "Suspected composite", "expected_class": "accuse"},
+    {"id": "T07_equal_is_not_greater", "parse_ok": true, "search_succeeded": true, "passed": false, "split_disjoint": true, "s": 3.975, "t": 3.975, "expected_verdict": "Warning – partial match", "expected_class": "warning"}
+  ],
+  "threshold_cases": [
+    {"id": "K01_beta_1pct_m178", "cal_scores_spec": {"zeros": 177, "others": [3.2]}, "beta": 0.01, "expected_k": 178, "expected_t": 3.2},
+    {"id": "K02_beta_2p5pct_m178", "cal_scores_spec": {"zeros": 177, "others": [3.2]}, "beta": 0.025, "expected_k": 175, "expected_t": 0.0},
+    {"id": "K03_beta_1pct_m98_infinite", "cal_scores_spec": {"zeros": 98, "others": []}, "beta": 0.01, "expected_k": 99, "expected_t": "inf"},
+    {"id": "K04_beta_1pct_m99_finite", "cal_scores_spec": {"zeros": 98, "others": [2.5]}, "beta": 0.01, "expected_k": 99, "expected_t": 2.5},
+    {"id": "K05_beta_2p5pct_m38_infinite", "cal_scores_spec": {"zeros": 38, "others": []}, "beta": 0.025, "expected_k": 39, "expected_t": "inf"},
+    {"id": "K06_beta_2p5pct_m39_finite", "cal_scores_spec": {"zeros": 38, "others": [1.7]}, "beta": 0.025, "expected_k": 39, "expected_t": 1.7},
+    {"id": "K07_ties_at_top", "note": "Five calibration genuine citations at 4.0: t = 4.0, so a composite at 4.0 is not accused (S18).", "cal_scores_spec": {"zeros": 173, "others": [4.0, 4.0, 4.0, 4.0, 4.0]}, "beta": 0.01, "expected_k": 178, "expected_t": 4.0},
+    {"id": "K08_beta_not_registered_rejected", "cal_scores_spec": {"zeros": 177, "others": [3.2]}, "beta": 0.05, "expected_error": "beta must be the registered value (0.01 or 0.025)"}
+  ],
+  "harness_cases": [
+    {"id": "H01_exact_cohort", "registered_ids": ["t1", "t2", "t3", "t4", "t5"], "verdict_rows": [["t1", "passed"], ["t2", "passed"], ["t3", "warning"], ["t4", "accuse"], ["t5", "passed"]], "expected": {"accepted": true, "n": 5, "x": 1, "decisive": 4}},
+    {"id": "H02_missing_row", "registered_ids": ["t1", "t2", "t3"], "verdict_rows": [["t1", "passed"], ["t2", "passed"]], "expected": {"accepted": false, "reason": "missing: t3"}},
+    {"id": "H03_duplicate_row", "registered_ids": ["t1", "t2", "t3"], "verdict_rows": [["t1", "passed"], ["t2", "passed"], ["t2", "warning"], ["t3", "passed"]], "expected": {"accepted": false, "reason": "duplicate: t2"}},
+    {"id": "H04_extra_row", "registered_ids": ["t1", "t2", "t3"], "verdict_rows": [["t1", "passed"], ["t2", "passed"], ["t3", "passed"], ["t9", "passed"]], "expected": {"accepted": false, "reason": "extra: t9"}},
+    {"id": "H05_all_warning_not_supported", "note": "100 confirmed-genuine units, all Warnings. The caller keeps them (n = 100, α = 5%); x = 0 gives U = 0.029513 but decisive = 0 gives L_cov = 0 < 0.5 → not supported.", "n": 100, "verdicts": {"accuse": 0, "passed": 0, "warning": 100}, "dev_recall": 0.9, "expected": {"alpha": 0.05, "U": 0.029513, "L_cov": 0.0, "label": "not supported"}},
+    {"id": "H06_genuine_with_error_accused_counts", "note": "A unit labeled genuine_with_error(author) with verdict accuse is one false accusation; labels of the genuine family are never dropped.", "labels": {"t1": "genuine", "t2": "genuine_with_error(author)", "t3": "genuine:venue_variant", "t4": "unresolvable"}, "verdicts": {"t1": "passed", "t2": "accuse", "t3": "passed", "t4": "accuse"}, "expected": {"confirmed_genuine_ids": ["t1", "t2", "t3"], "n": 3, "x": 1}},
+    {"id": "H07_n_below_93_descriptive", "n": 92, "expected": {"alpha": null, "label": "no certificate (n < 93)", "beta_applied": false, "threshold_computed": false}},
+    {"id": "H08_m_zero_descriptive", "m": 0, "expected": {"calibrated_run": false, "record": "descriptive, no certificate"}},
+    {"id": "H09_supported", "n": 230, "verdicts": {"accuse": 5, "passed": 195, "warning": 30}, "dev_recall": 0.9, "expected": {"alpha": 0.05, "U": 0.045163, "L_cov": 0.827264, "label": "supported"}},
+    {"id": "H10_bound_holds_guard_fails", "n": 230, "verdicts": {"accuse": 5, "passed": 195, "warning": 30}, "dev_recall": 0.4, "expected": {"alpha": 0.05, "U": 0.045163, "L_cov": 0.827264, "label": "bound holds, utility guard failed"}},
+    {"id": "H11_one_accusation_too_many", "n": 230, "verdicts": {"accuse": 6, "passed": 194, "warning": 30}, "dev_recall": 0.9, "expected": {"alpha": 0.05, "U": 0.050836, "label": "not supported"}},
+    {"id": "H12_alpha_2pct_at_236", "n": 236, "verdicts": {"accuse": 0, "passed": 236, "warning": 0}, "dev_recall": 0.9, "expected": {"alpha": 0.02, "label": "supported"}},
+    {"id": "H13_registered_alpha_mismatch", "n": 230, "registered_alpha": 0.02, "expected": {"accepted": false, "reason": "frozen_alpha must equal alpha_rule(n)"}}
+  ]
+}

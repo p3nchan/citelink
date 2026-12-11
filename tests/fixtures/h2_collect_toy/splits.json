@@ -1,0 +1,29 @@
+{
+  "schema": "citelink.splits/1",
+  "seed": 1,
+  "dev": [
+    {
+      "doc_id": "d1",
+      "reasons": [
+        "sample"
+      ]
+    }
+  ],
+  "cal": [
+    {
+      "doc_id": "c1",
+      "citations": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "test": [
+    {
+      "doc_id": "t1",
+      "idx": 1,
+      "band": "index"
+    }
+  ]
+}
